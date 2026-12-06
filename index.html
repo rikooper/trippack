@@ -79,7 +79,7 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 }
 .tab-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 6px;background:none;border:none;color:var(--fg3);font-size:.58rem;font-weight:500;transition:color .15s}
 .tab-btn .ti{font-size:1.25rem;line-height:1}
-.tab-btn.active{color:var(--teal)}
+.tab-btn.active{color:#1a9bb5;font-weight:700}
 
 /* ═══════════════════ SCREENS ═══════════════════ */
 .screen{display:none;padding:14px max(16px,var(--safe-r)) 24px max(16px,var(--safe-l))}
@@ -349,7 +349,7 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 <!-- ═══════════════════ SCREENS ═══════════════════ -->
 
 <!-- WARDROBE -->
-<div class="screen active" id="screen-wardrobe">
+<div class="screen" id="screen-wardrobe">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
     <div class="section-title" style="margin:0">My Wardrobe</div>
     <button class="btn btn-primary btn-sm" id="btn-add-clothing">＋ Add</button>
@@ -359,7 +359,7 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 </div>
 
 <!-- TRIPS -->
-<div class="screen" id="screen-trips">
+<div class="screen active" id="screen-trips">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
     <div class="section-title" style="margin:0">Trips</div>
     <button class="btn btn-primary btn-sm" id="btn-add-trip">＋ New Trip</button>
@@ -449,10 +449,10 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 
 <!-- ═══════════════════ TAB BAR ═══════════════════ -->
 <nav class="tab-bar">
-  <button class="tab-btn active" data-screen="wardrobe"><span class="ti">👗</span>Wardrobe</button>
-  <button class="tab-btn" data-screen="trips"><span class="ti">✈️</span>Trips</button>
+  <button class="tab-btn active" data-screen="trips"><span class="ti">✈️</span>Trips</button>
   <button class="tab-btn" data-screen="planner"><span class="ti">📅</span>Planner</button>
   <button class="tab-btn" data-screen="pack"><span class="ti">🧳</span>Pack This</button>
+  <button class="tab-btn" data-screen="wardrobe"><span class="ti">👗</span>Wardrobe</button>
   <button class="tab-btn" data-screen="essentials"><span class="ti">✅</span>Essentials</button>
   <button class="tab-btn" data-screen="settings"><span class="ti">⚙️</span>Settings</button>
 </nav>
@@ -507,7 +507,7 @@ function toast(msg){
 }
 
 /* ═══════════════════ PHOTO UTILS ═══════════════════ */
-function resizeToBase64(file,maxPx=600){
+function resizeToBase64(file,maxPx=400){
   return new Promise(resolve=>{
     const img=new Image();
     const url=URL.createObjectURL(file);
@@ -517,7 +517,7 @@ function resizeToBase64(file,maxPx=600){
       c.width=img.width*scale;c.height=img.height*scale;
       c.getContext('2d').drawImage(img,0,0,c.width,c.height);
       URL.revokeObjectURL(url);
-      resolve(c.toDataURL('image/jpeg',.65));
+      resolve(c.toDataURL('image/jpeg',.45));
     };
     img.src=url;
   });
