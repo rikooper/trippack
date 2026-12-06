@@ -786,9 +786,12 @@ window.selectTrip=function(id){
   updatePills();renderTrips();toast('Trip selected: '+getActiveTrip()?.name);
 };
 document.getElementById('btn-add-trip').addEventListener('click',()=>openTripSheet(null));
+document.getElementById('tr-dest').addEventListener('input',()=>{
+  document.getElementById('tr-dest')._userEdited=true;
+});
 document.getElementById('tr-name').addEventListener('input',()=>{
   const dest=document.getElementById('tr-dest');
-  if(!dest.value.trim())dest.value=document.getElementById('tr-name').value;
+  if(!dest._userEdited)dest.value=document.getElementById('tr-name').value;
 });
 window.editTrip=function(id){
   const t=trips.find(x=>x.id===id);if(t)openTripSheet(t);
@@ -799,7 +802,9 @@ function openTripSheet(t){
   document.getElementById('tr-name').value=t?.name||'';
   document.getElementById('tr-start').value=t?.start||today();
   document.getElementById('tr-end').value=t?.end||'';
-  document.getElementById('tr-dest').value=t?.dest||'';
+  const destEl=document.getElementById('tr-dest');
+  destEl.value=t?.dest||'';
+  destEl._userEdited=!!(t?.dest);
   document.getElementById('tr-activities').value=t?.activities||'';
   document.getElementById('tr-delete').style.display=t?'block':'none';
   document.getElementById('tr-duplicate').style.display=t?'block':'none';
