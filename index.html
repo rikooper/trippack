@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjogIlRyaXBQYWNrIiwgInNob3J0X25hbWUiOiAiVHJpcFBhY2siLCAiZGVzY3JpcHRpb24iOiAiRmFtaWx5IHRyaXAgcGFja2luZyBwbGFubmVyIiwgInN0YXJ0X3VybCI6ICIuIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmNWYwZWEiLCAidGhlbWVfY29sb3IiOiAiIzRhOGZhMCIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQVlBQUFEMGVOVDZBQUFMRjBsRVFWUjQydTNkelkwVGFSU0cwVnVmbkFBU0FTQjFBc1JoQitGZXNJSUZ0bGdSd2F4R2JoYk1haFoyRU80NFNNQVNBWXcwSVpnVkVvUEdDR2ovZkZYdk9lc1IzWlNuNmo1MXE3b1ppaWViYjdaSFJ3SGd1aDdYOTRPajhQc2NQRU1lUUJ3SUFBeDdBRkVnQUF4OUFNU0FBRER3QVJBRUFzRGdCMEFJQ0FCREh3QXhJQUFNZmdDRWdBQXc5QUVRQXdMQTRBZEFDQWdBZ3g4QUlTQUFESDRBaE1CRk5jTWZBUExtMHVBQUEwRGVOcUFaL2dDUU42OEdCeElBOHJZQnpmQUhnTHc1TmpoZ0FKQzNEV2lHUHdEa3piZm00QUJBM3B3YkhCQUFxTGhIQXMzd0I0QzgrZGNNZndESW00UE44QWVBdkFob2hqOEE1RVZBTS93QklDOENtdUVQQUhrUjBBeC9BTWlMZ0diNEEwQmVCRFRESHdEeUlxQVovZ0NRRndITjhBZUF2QWhvaGo4QTVFVkFNL3dCSUM4Q21rTUtBSG1hdTM4QXlOc0NOTU1mQVBJaW9CbitBSkFYQWQ0QkFJRHlEb0M3ZndBSTJBSTB3eDhBOGlMQUl3QUFLSThBM1AwRFFNQVdvQm4rQUpBWEFSNEJBRUI1Qk9EdUh3QUN0Z0ROOEFlQXZBandDQUFBeWlNQWQvOEFFTEFGc0FFQUFCc0FkLzhBa0xBRnNBRUFBQnNBZC84QWtMQUZzQUVBQUJzQUFDQStBS3ovQWFBbStSakFCZ0FBYkFEYy9RTkF3aGJBQmdBQWJBQUFnTmdBc1A0SGdKcjBZd0FiQUFDd0FYRDNEd0FKV3dBYkFBQ3dBUUFBQkFBQU1QMEE4UHdmQUNyaVBRQWJBQUR3Q0FBQWlBb0E2MzhBcUpqSEFEWUFBT0FSQUFBZ0FBQUFBUUFBVE1OUTVRVkFBTEFCQUFBRUFBQWdBQUFBQVFBQUNBQUFRQUFBQUowR2dCOEJCQUFiQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQWdBQUFBQVFBQUNBQUFRQUFBQUFJQUFCQUFBSUFBQUFBRUFBQWdBQUFBQVFBQVhON01JWUR6MmErV0RzS0ZMUjUyRGdJSUFERDBrNCszR0FBQkFBWi84R2NnQkVBQWdNRXZCSUR5RWlBWS9qNGZRQUNBNGVKekFnUUFHQ28rTHhBQWdHSGljd01CQUJnaVBqOFFBR0I0NEhNRUFRQUFDQUJ3MTRqUEV3UUFBQ0FBd04waVBsY1FBQUNBQUFBQXlqOEdCRFg2TmJGL2xLYlB6MmEvV3Zwc3dBWUFMc09BY1Z4QkFJQWhoZU1MQWdBQUVBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQkFBQUFBQWdBQUVBQUFJQUFjQWdBUUFBQ0FBQUFBQkFBQUlBQ0EvOXF2bGc2QzR3c0NBQXdwSEZmbzB6RGZiSThPQXhnMENSWVBPd2NCYkFBQVFBQUFBQUlBeXBvWW55c0lBQUJnU21ZT1FhVzk0SFp3RlBCeUozVjZVM0xuS0pTZkFzRFFCOFFBQWdCREh4QURsSGNBTVB3QjF4VnNBSENDQXJZQjJBQmcrQU91TndnQW5JeUE2dzRDQUNjaDRQcURBTURKQjdnT0lRQncwZ0d1UndnQUFFQUFxRzIxRGJndUlRQ2NaQUN1VHdnQUFFQUFBQUFDb0t6WEFGeW5FQUFBSUFBQUFBRkFXYXNCdUY0SkFBQkFBQUFBQWdBQUVBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQkFBQUFBQWdBQUVBQUFnQUFBQUFRQUFDQUFBRUFBQUFBQ0FBQVFBQUNBQUFBQUJBQUFJQUFBQUFFQUFBZ0FBRUFBQUFBQ0FBQVFBQUNBQUFBQUJBQUFJQUFBQUFFQUFBZ0FBRUFBQUlBQUFBQUVBQUFnQUFBQUFRQUFDQUFBUUFBQUFBSUFBQkFBQUlBQUFBQUVBQUFnQUFBQUFRQUFDQUFBUUFBQUFBSUFBQkFBQUlBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBTG1qbUVNRDR2Zm13dnJ2MjEvejRkbk53NUVFQUFDR0QvL3V2TFFSQUFIQkZpNGZkMzQ1Q3RoZkRwejk2aVpEUHg1ZnZmU0xaOXF2bEswZWh2QU1BWkF6L1hyOGZRQUNBNFM4Q0FBRUFBQWdBY1BkdkN3QUNBQUFRQUFDQUFBQUFCQUFBSUFBQUFBRUFBQWdBQUVBQUFBQUNBQUFRQUFDQUFBQUFCQUFBSUFBQUFBRUFBQWdBQUVBQUFBQUNBTWJuOC9IbGU5OGZJQUFBQUFFQXRnQytMMEFBZ0Fndy9JRVRaZzdCT08xWHkxZU9RcnJsNGMySDlkMnR2NHVQYnplSHF2TC9Jd2dBNE1yRHQyNFJBbCsvTmlBQWdCdUhBRUI1QndBQUVBQUFnQUFBQUFFQUFBZ0FBRUFBQUFBQ0FBQVFBQUNBQUFBQUJBQUFJQUFBQUFFQUFBZ0FBRUFBQUFBQ0FBQVFBQUNBQUFBQUJBQUFJQUFBQUFFQUFBSUFBQkFBQUlBQUFBQUVBQUFnQUFBQUFRQUFDQUFBUUFBQUFBSUFBQkFBQUlBQUFBQUVBQUFnQUFBQUFRQUFDQUFBUUFBQUFBSUFBQkFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBSUFBQUFBRUFBQWdBQUFBQVFBQUNBQUFRQUJ3QVl1SDNaMmpBTGhlY1M0emg0RHY3WGQvbmp4NUY4dDNCMGNJbkw4SUFBSXVHcWYrT3hjVGNQNHlYc044c3owNkRDTTYwVmZMd3kwdUhEL2lRZ0o5RC81cm5yL1cvK1VkQURJdUh1Zjhjd0RuTCtVUkFQMWZPUDd2ejdRTkFPY3ZOZ0JVZjIvWFhycjIzVTNBZU0rdnAvNzUxdjhDQUQ5aUE3Z3VJUUJJdVh1d0JRRG5Md0tBem1yNzJpZTFpd2lNOTN6NjFhL243bDhBWU9VR3VBNGhBT2psNUx2VjNiZ3RBSXozUFBxWnIydjRDd0FVT09DNmd3REF5UWk0M2xCK0ZUQjF3MThYM01NYTNpOFhnZkUrUnZ2Mi9EWDRiUUJRNTREckN1VlhBZFB4eWZyNm1XTUJHUHpZQUFBQU5nQzRnNEIrMmVCaEF3QUFDQUFBUUFEd0EzLzkreno2NjRQejEvbUxBQUFBQkFBQUNBREtHckdzRDhINTYvd1ZBQUNBQU1CZGhMc0hjUDRpQUhBUmNmRUE1eThDQUFBUUFPVGVSYmg3QU9jdjR6RE1OOXVqdzFDaHYyZjhIeGNPY1A0NmYyMEFjRGZoNGdIT1gyd0FjRGZod2dIT1h3UUFMaVl1R3VEOFJRQUFBT1VkQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQWNESUFIdGYzZzhNQUFEWUFBSUFBQUFBRUFBQWdBQUFBQVFBQUNBQUFvTnNBOEtPQUFKRGpjWDAvMkFBQWdFY0FBSUFBQUFBRUFBQXdzUUR3SWlBQVZNUUxnRFlBQU9BUkFBQVFHUUFlQXdCQVRYNzlid01BQURZQUFJQUFBQUJ5QXNCN0FBQlFrMzcrYndNQUFEWUF0Z0FBa0hEM2J3TUFBRFlBQUVCOEFIZ01BQUExeWZXL0RRQUEyQURZQWdCQXd0Mi9EUUFBMkFBQUFBS2dQQVlBZ0pyZyt0OEdBQUJzQUd3QkFDRGg3dDhHQUFCc0FHd0JBQ0RoN3Q4R0FBQnNBR3dCQUNEaDd2KzNOZ0FpQUFER1BmdzlBZ0NBOGdqQUZnQUFBdTcrbjdRQkVBRUFNTTdoN3hFQUFKUkhBTFlBQUJCdzkzK1dEWUFJQUlCeERYK1BBQUNnUEFLd0JRQ0FnTHYvczI0QVJBQUFqR1A0bi8wUmdBZ0FnUDZIdjNjQUFLQzhBMkFMQUFBQmQvOFgyd0NJQUFEb2U2NjJNWDJ6QUdENGorQWRBQkVBQUgzTzBUYm1ieDRBRFArT2Z3cEFCQUJBWDNPelRla3ZBd0NHZjRlL0IwQUVBRUFmYzdKTitTOEhBSVovUjc4SlVBUUF3RzNuWWt2Nnl3S0E0ZC9CdndVZ0FnQXcvS3ZpQWtBRUFHRDQzMFpYdzNlKzJSNzlMd0dBd1Ird0FiQU5BTUR3RHc4QUVRQ0E0Vjk1andES0l3RUFEUDdNRFlCdEFBQ0dmL2dHd0RZQUFJTS9jQU5nR3dDQTRSKytBYkFOQU1EZ0Q5d0EyQVlBWUM2RmJ3QnNBd0F3K01NRFFBZ0FZUEFIQjRBUUFNRGdEdzRBTVFDQW9SOGVBRUlBQUlNL09BREVBQUNHZm5nQUNBRUEvSGg1Y0FBSUFnQURQNWtBRUFNQWhyNEFRQlFBR1BZSnZnQnNUemt3ckx3aVN3QUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-title" content="TripPack">
+<meta name="theme-color" content="#f5f0ea">
+<title>TripPack</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+<style>
+/* Hide Netlify badge */
+[data-netlify-deploy-id],[class*="netlify"]{display:none!important}
+
+/* ═══════════════════ TOKENS ═══════════════════ */
+:root{
+  --teal:#4a8fa0;--teal-lt:#e6f3f7;--teal-md:#b8d8e4;
+  --sand:#c4956a;--sand-lt:#faf3eb;--sand-md:#e8d0b4;
+  --sage:#6a9070;--sage-lt:#eaf2ec;
+  --bg:#f5f0ea;--card:#ffffff;--warm:#faf6f0;--warm2:#ede6dc;--warm3:#d4c8b4;
+  --fg:#2a2520;--fg2:#5a5248;--fg3:#9a9088;
+  --red:#c0392b;--red-lt:#fdf0ef;
+  --radius:14px;--radius-sm:9px;
+  --shadow:0 2px 12px rgba(0,0,0,.07);--shadow-lg:0 8px 32px rgba(0,0,0,.13);
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+  --th:62px;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1a18;--card:#262320;--warm:#262320;--warm2:#302c28;--warm3:#3e3830;
+    --fg:#f0ece6;--fg2:#b0a898;--fg3:#706860;
+    --teal-lt:#172028;--sand-lt:#281e14;--sage-lt:#1a2420;
+    --shadow:0 2px 12px rgba(0,0,0,.3);--shadow-lg:0 8px 32px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1a18;--card:#262320;--warm:#262320;--warm2:#302c28;--warm3:#3e3830;
+  --fg:#f0ece6;--fg2:#b0a898;--fg3:#706860;
+  --teal-lt:#172028;--sand-lt:#281e14;--sage-lt:#1a2420;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);min-height:100dvh;overflow-x:hidden;padding-bottom:calc(var(--th) + var(--safe-b))}
+img{max-width:100%}
+button{font-family:inherit;cursor:pointer}
+input,textarea,select{font-family:inherit;font-size:1rem}
+
+/* ═══════════════════ HEADER ═══════════════════ */
+.app-header{
+  position:sticky;top:0;z-index:100;background:var(--card);
+  border-bottom:1px solid var(--warm2);
+  padding:calc(var(--safe-t) + 10px) max(16px,var(--safe-r)) 10px max(16px,var(--safe-l));
+  display:flex;align-items:center;gap:10px;
+}
+.app-header h1{font-family:'Playfair Display',Georgia,serif;font-size:1.35rem;color:var(--teal);flex:1}
+.traveler-pill{
+  background:var(--teal-lt);border:1.5px solid var(--teal-md);color:var(--teal);
+  border-radius:20px;padding:5px 12px;font-size:.78rem;font-weight:600;
+  cursor:pointer;display:flex;align-items:center;gap:5px;max-width:130px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.trip-pill{
+  background:var(--sand-lt);border:1.5px solid var(--sand-md);color:var(--sand);
+  border-radius:20px;padding:5px 12px;font-size:.78rem;font-weight:600;
+  cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px;
+}
+
+/* ═══════════════════ TAB BAR ═══════════════════ */
+.tab-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:200;
+  background:var(--card);border-top:1px solid var(--warm2);
+  display:flex;padding-bottom:var(--safe-b);
+  padding-left:var(--safe-l);padding-right:var(--safe-r);
+}
+.tab-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 6px;background:none;border:none;color:var(--fg3);font-size:.58rem;font-weight:500;transition:color .15s}
+.tab-btn .ti{font-size:1.25rem;line-height:1}
+.tab-btn.active{color:var(--teal)}
+
+/* ═══════════════════ SCREENS ═══════════════════ */
+.screen{display:none;padding:14px max(16px,var(--safe-r)) 24px max(16px,var(--safe-l))}
+.screen.active{display:block}
+
+/* ═══════════════════ TYPE HELPERS ═══════════════════ */
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;color:var(--fg);margin-bottom:12px}
+.label{font-size:.73rem;font-weight:600;color:var(--fg3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.hint{font-size:.78rem;color:var(--fg3);margin-top:4px;line-height:1.5}
+
+/* ═══════════════════ CARDS ═══════════════════ */
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px;margin-bottom:11px}
+
+/* ═══════════════════ BUTTONS ═══════════════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:none;border-radius:var(--radius-sm);font-size:.9rem;font-weight:600;padding:11px 18px;cursor:pointer;transition:opacity .15s,transform .1s}
+.btn:active{opacity:.8;transform:scale(.97)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-secondary{background:var(--teal-lt);color:var(--teal);border:1.5px solid var(--teal-md)}
+.btn-sand{background:var(--sand);color:#fff}
+.btn-danger{background:var(--red-lt);color:var(--red);border:1.5px solid #f5c6c3}
+.btn-full{width:100%;margin-bottom:8px}
+.btn-sm{padding:7px 12px;font-size:.8rem}
+
+/* ═══════════════════ FORMS ═══════════════════ */
+.field{margin-bottom:13px}
+.field input,.field textarea,.field select{width:100%;padding:11px 13px;border:1.5px solid var(--warm3);border-radius:var(--radius-sm);background:var(--warm);color:var(--fg);font-size:1rem;outline:none;transition:border-color .15s}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--teal)}
+.field textarea{resize:vertical;min-height:70px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* ═══════════════════ SHEET ═══════════════════ */
+.sheet-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:400;opacity:0;pointer-events:none;transition:opacity .2s}
+.sheet-overlay.on{opacity:1;pointer-events:all}
+.sheet{position:fixed;bottom:0;left:0;right:0;z-index:500;background:var(--card);border-radius:20px 20px 0 0;max-height:92dvh;overflow-y:auto;padding:0 max(16px,var(--safe-r)) calc(24px + var(--safe-b)) max(16px,var(--safe-l));transform:translateY(100%);transition:transform .28s cubic-bezier(.4,0,.2,1)}
+.sheet.on{transform:translateY(0)}
+.sheet-handle{width:36px;height:4px;background:var(--warm3);border-radius:2px;margin:12px auto 16px}
+.sheet-title{font-family:'Playfair Display',Georgia,serif;font-size:1.15rem;margin-bottom:18px;color:var(--fg)}
+
+/* ═══════════════════ WARDROBE GRID ═══════════════════ */
+.wardrobe-category{margin-bottom:20px}
+.wardrobe-category-title{font-size:.8rem;font-weight:700;color:var(--fg3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:9px;padding-left:2px}
+.wardrobe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.wardrobe-item{position:relative;aspect-ratio:3/4;border-radius:var(--radius-sm);overflow:hidden;background:var(--warm2);cursor:pointer;box-shadow:var(--shadow)}
+.wardrobe-item img{width:100%;height:100%;object-fit:cover}
+.wardrobe-item .wi-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:.65rem;font-weight:600;padding:14px 6px 5px;line-height:1.2}
+.wardrobe-item.selected::after{content:'✓';position:absolute;top:5px;right:5px;background:var(--teal);color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700}
+.wardrobe-item.selected{outline:2.5px solid var(--teal)}
+.wardrobe-item.packed{}
+.wi-expand{position:absolute;top:5px;left:5px;background:rgba(0,0,0,.45);color:#fff;border:none;border-radius:50%;width:24px;height:24px;font-size:.65rem;display:flex;align-items:center;justify-content:center;cursor:pointer;line-height:1}
+.wi-add{border:2px dashed var(--warm3);background:var(--warm);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:var(--fg3);font-size:.75rem;cursor:pointer}
+.wi-add span{font-size:1.6rem}
+
+/* ═══════════════════ TRIP CARD ═══════════════════ */
+.trip-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-bottom:12px;cursor:pointer}
+.trip-card-header{background:linear-gradient(135deg,var(--teal) 0%,#357a8a 100%);padding:16px;color:#fff}
+.trip-card-name{font-family:'Playfair Display',Georgia,serif;font-size:1.1rem}
+.trip-card-dates{font-size:.78rem;opacity:.85;margin-top:3px}
+.trip-card-body{padding:12px 14px}
+.trip-card-meta{font-size:.78rem;color:var(--fg3)}
+
+/* ═══════════════════ DAY PLANNER ═══════════════════ */
+.day-tabs{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px;scrollbar-width:none}
+.day-tabs::-webkit-scrollbar{display:none}
+.day-tab{flex-shrink:0;padding:7px 14px;border-radius:20px;border:1.5px solid var(--warm3);background:var(--warm);color:var(--fg2);font-size:.8rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.day-tab.active{background:var(--teal);border-color:var(--teal);color:#fff}
+
+.time-slot{margin-bottom:16px}
+.time-slot-title{font-size:.75rem;font-weight:700;color:var(--fg3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.outfit-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.outfit-thumb{width:64px;height:80px;border-radius:var(--radius-sm);overflow:hidden;position:relative;flex-shrink:0;box-shadow:var(--shadow)}
+.outfit-thumb img{width:100%;height:100%;object-fit:cover}
+.outfit-thumb .rm{position:absolute;top:2px;right:2px;background:rgba(0,0,0,.55);color:#fff;border:none;border-radius:50%;width:18px;height:18px;font-size:.6rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.outfit-add{width:64px;height:80px;border:2px dashed var(--warm3);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--fg3);cursor:pointer;background:var(--warm);flex-shrink:0}
+.outfit-note{flex:1;min-width:120px}
+.outfit-note input{width:100%;padding:8px 10px;border:1.5px solid var(--warm3);border-radius:var(--radius-sm);background:var(--warm);color:var(--fg);font-size:.82rem}
+
+/* ═══════════════════ PACKING LIST ═══════════════════ */
+.pack-section{margin-bottom:20px}
+.pack-section-title{font-size:.8rem;font-weight:700;color:var(--fg3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:9px}
+.pack-item{display:flex;align-items:center;gap:11px;padding:10px 13px;background:var(--card);border-radius:var(--radius-sm);box-shadow:var(--shadow);margin-bottom:7px;cursor:pointer}
+.pack-item.checked .pack-label{text-decoration:line-through;color:var(--fg3)}
+.pack-check{width:22px;height:22px;border-radius:50%;border:2px solid var(--warm3);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:.75rem;color:#fff}
+.pack-item.checked .pack-check{background:var(--sage);border-color:var(--sage)}
+.pack-label{flex:1;font-size:.9rem}
+.pack-thumb{width:52px;height:66px;border-radius:8px;overflow:hidden;flex-shrink:0}
+.pack-thumb img{width:100%;height:100%;object-fit:cover}
+
+/* ═══════════════════ ESSENTIALS ═══════════════════ */
+.essential-item{display:flex;align-items:center;gap:11px;padding:11px 13px;background:var(--card);border-radius:var(--radius-sm);box-shadow:var(--shadow);margin-bottom:7px}
+.essential-item.checked .essential-label{text-decoration:line-through;color:var(--fg3)}
+.essential-check{width:22px;height:22px;border-radius:50%;border:2px solid var(--warm3);flex-shrink:0;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.75rem;color:#fff}
+.essential-item.checked .essential-check{background:var(--sage);border-color:var(--sage)}
+.essential-label{flex:1;font-size:.9rem}
+.essential-delete{background:none;border:none;color:var(--fg3);font-size:1rem;padding:4px}
+
+/* ═══════════════════ WEATHER ═══════════════════ */
+.weather-upload{border:2px dashed var(--warm3);border-radius:var(--radius);padding:24px 16px;text-align:center;cursor:pointer;background:var(--warm);margin-bottom:14px}
+.weather-upload p{font-size:.85rem;color:var(--fg3);margin-top:7px}
+.weather-img{width:100%;border-radius:var(--radius);margin-bottom:12px;box-shadow:var(--shadow)}
+
+/* ═══════════════════ TRAVELER ITEMS ═══════════════════ */
+.traveler-item{display:flex;align-items:center;gap:12px;padding:13px;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:9px;cursor:pointer}
+.traveler-avatar{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:700;flex-shrink:0}
+.traveler-info{flex:1;min-width:0}
+.traveler-name{font-weight:600;font-size:.95rem}
+.traveler-sub{font-size:.75rem;color:var(--fg3);margin-top:1px}
+
+/* ═══════════════════ EMPTY ═══════════════════ */
+.empty{text-align:center;padding:36px 20px;color:var(--fg3)}
+.empty .ei{font-size:2.6rem;margin-bottom:11px}
+.empty p{font-size:.88rem;line-height:1.5}
+
+/* ═══════════════════ TOAST ═══════════════════ */
+#toast{position:fixed;bottom:calc(var(--th) + var(--safe-b) + 14px);left:50%;transform:translateX(-50%) translateY(10px);background:#2a2520;color:#fff;border-radius:20px;padding:9px 18px;font-size:.85rem;font-weight:500;z-index:900;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;white-space:nowrap}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ═══════════════════ PHOTO VIEWER ═══════════════════ */
+.photo-viewer{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:800;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .2s}
+.photo-viewer.on{opacity:1;pointer-events:all}
+.photo-viewer img{max-width:94vw;max-height:88vh;border-radius:12px;object-fit:contain}
+.pv-close{position:absolute;top:calc(var(--safe-t) + 14px);right:18px;background:rgba(255,255,255,.18);border:none;color:#fff;width:38px;height:38px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+
+/* ═══════════════════ WARDROBE PICKER SHEET ═══════════════════ */
+.wp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:16px}
+.wp-item{aspect-ratio:3/4;border-radius:var(--radius-sm);overflow:hidden;background:var(--warm2);cursor:pointer;position:relative;box-shadow:var(--shadow)}
+.wp-item img{width:100%;height:100%;object-fit:cover}
+.wp-item .wi-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:.62rem;font-weight:600;padding:12px 5px 4px;line-height:1.2}
+.wp-item.selected{outline:2.5px solid var(--teal)}
+.wp-item.selected::after{content:'✓';position:absolute;top:5px;right:5px;background:var(--teal);color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700}
+.wp-cat-title{font-size:.75rem;font-weight:700;color:var(--fg3);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 8px}
+</style>
+</head>
+<body>
+
+<div id="toast"></div>
+
+<!-- PHOTO VIEWER -->
+<div class="photo-viewer" id="photo-viewer">
+  <button class="pv-close" id="pv-close">✕</button>
+  <img id="pv-img" src="" alt="">
+</div>
+
+<!-- SHEET OVERLAY -->
+<div class="sheet-overlay" id="sheet-overlay"></div>
+
+<!-- TRAVELER SHEET -->
+<div class="sheet" id="sh-traveler">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title" id="sh-traveler-title">Add Traveler</div>
+  <div class="field"><div class="label">Name</div><input id="t-name" placeholder="e.g. Susan"></div>
+  <div class="field"><div class="label">Gender (for clothing categories)</div>
+    <select id="t-gender"><option value="f">Woman</option><option value="m">Man</option></select>
+  </div>
+  <input type="hidden" id="t-id">
+  <button class="btn btn-primary btn-full" id="t-save">Save</button>
+  <button class="btn btn-danger btn-full" id="t-delete" style="display:none;margin-top:4px">Remove Traveler</button>
+</div>
+
+<!-- TRIP SHEET -->
+<div class="sheet" id="sh-trip">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title" id="sh-trip-title">New Trip</div>
+  <div class="field"><div class="label">Trip Name</div><input id="tr-name" placeholder="e.g. Hawaii Family Trip"></div>
+  <div class="two-col">
+    <div class="field"><div class="label">Departure Date</div><input id="tr-start" type="date"></div>
+    <div class="field"><div class="label">Return Date</div><input id="tr-end" type="date"></div>
+  </div>
+  <div class="field"><div class="label">Destination</div><input id="tr-dest" placeholder="e.g. Maui, Hawaii"></div>
+  <div class="field"><div class="label">Activities (helps AI suggest what to pack)</div>
+    <textarea id="tr-activities" placeholder="e.g. beach, snorkeling, two nice dinners, hiking, luau"></textarea>
+  </div>
+  <input type="hidden" id="tr-id">
+  <button class="btn btn-primary btn-full" id="tr-save">Save Trip</button>
+  <button class="btn btn-secondary btn-full" id="tr-duplicate" style="display:none;margin-top:4px">📋 Duplicate This Trip</button>
+  <button class="btn btn-danger btn-full" id="tr-delete" style="display:none;margin-top:4px">Delete Trip</button>
+</div>
+
+<!-- WARDROBE ADD ITEM SHEET -->
+<div class="sheet" id="sh-wardrobe-add">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">Add Clothing Item</div>
+  <div style="border:2px dashed var(--warm3);border-radius:var(--radius);padding:22px;text-align:center;cursor:pointer;background:var(--warm);margin-bottom:14px" id="wi-photo-area">
+    <div style="font-size:2rem">👗</div>
+    <p style="font-size:.85rem;color:var(--fg3);margin-top:6px">Tap to photograph clothing item</p>
+    <input type="file" id="wi-photo-input" accept="image/*" capture="environment" style="display:none">
+  </div>
+  <img id="wi-preview" style="display:none;width:100%;border-radius:var(--radius-sm);margin-bottom:12px;max-height:220px;object-fit:cover">
+  <div class="field"><div class="label">Item Name</div><input id="wi-name" placeholder="e.g. Blue linen blouse"></div>
+  <div class="field"><div class="label">Category</div><select id="wi-cat"></select></div>
+  <div class="field"><div class="label">Color / Notes</div><input id="wi-color" placeholder="e.g. Navy, floral print"></div>
+  <input type="hidden" id="wi-id">
+  <button class="btn btn-primary btn-full" id="wi-save">Save Item</button>
+  <button class="btn btn-danger btn-full" id="wi-delete" style="display:none;margin-top:4px">Remove Item</button>
+</div>
+
+<!-- WARDROBE PICKER SHEET (for day planner) -->
+<div class="sheet" id="sh-wp">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">Choose Items</div>
+  <div id="wp-content"></div>
+  <button class="btn btn-primary btn-full" id="wp-done">Done</button>
+</div>
+
+<!-- DUPLICATE TRIP SHEET -->
+<div class="sheet" id="sh-dup-trip">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">Duplicate Trip</div>
+  <p class="hint" style="margin-bottom:14px">Creates a copy of this trip with all its day plans. Give it a new name and update the dates.</p>
+  <div class="field"><div class="label">New Trip Name</div><input id="dup-name" placeholder="e.g. Hawaii 2027"></div>
+  <div class="two-col">
+    <div class="field"><div class="label">New Departure Date</div><input id="dup-start" type="date"></div>
+    <div class="field"><div class="label">New Return Date</div><input id="dup-end" type="date"></div>
+  </div>
+  <input type="hidden" id="dup-source-id">
+  <button class="btn btn-primary btn-full" id="dup-save">Create Duplicate</button>
+</div>
+
+<!-- ADD MANUAL PACK ITEM SHEET -->
+<div class="sheet" id="sh-manual-pack">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">Add Item to Pack List</div>
+  <p class="hint" style="margin-bottom:12px">Add any item manually — gear, accessories, or anything not in your wardrobe.</p>
+  <div class="field"><div class="label">Item Name</div><input id="mp-name" placeholder="e.g. Swim goggles, Rain poncho"></div>
+  <div class="field"><div class="label">Category</div>
+    <select id="mp-cat">
+      <option value="Manual Items">Manual Items</option>
+      <option value="Jeans & Pants">Jeans & Pants</option>
+      <option value="Shirts">Shirts</option>
+      <option value="Shoes">Shoes</option>
+      <option value="Jewelry & Accessories">Jewelry & Accessories</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+  <button class="btn btn-primary btn-full" id="mp-save">Add to Pack List</button>
+</div>
+
+<!-- AI SUGGESTIONS SHEET -->
+<div class="sheet" id="sh-ai">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">AI Packing Suggestions</div>
+  <div id="ai-content" style="font-size:.88rem;color:var(--fg2);line-height:1.7;margin-bottom:16px"></div>
+  <button class="btn btn-primary btn-full" id="ai-add-all">＋ Add All to Essentials</button>
+  <button class="btn btn-secondary btn-full" id="ai-close">Done</button>
+</div>
+
+<!-- ADD ESSENTIAL SHEET -->
+<div class="sheet" id="sh-essential">
+  <div class="sheet-handle"></div>
+  <div class="sheet-title">Add Essential Item</div>
+  <div class="field"><div class="label">Item</div><input id="ess-input" placeholder="e.g. Travel adapter"></div>
+  <button class="btn btn-primary btn-full" id="ess-save">Add</button>
+</div>
+
+<!-- ═══════════════════ HEADER ═══════════════════ -->
+<header class="app-header">
+  <h1>TripPack ✈️</h1>
+  <div class="trip-pill" id="trip-pill-btn" style="display:none">
+    <span id="trip-pill-name">No Trip</span>
+  </div>
+  <div class="traveler-pill" id="traveler-pill-btn">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    <span id="traveler-pill-name">Select</span>
+  </div>
+</header>
+
+<!-- ═══════════════════ SCREENS ═══════════════════ -->
+
+<!-- WARDROBE -->
+<div class="screen active" id="screen-wardrobe">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+    <div class="section-title" style="margin:0">My Wardrobe</div>
+    <button class="btn btn-primary btn-sm" id="btn-add-clothing">＋ Add</button>
+  </div>
+  <p class="hint" style="margin-bottom:14px">Photograph your clothes to pack visually. Tap an item to edit or remove.</p>
+  <div id="wardrobe-content"></div>
+</div>
+
+<!-- TRIPS -->
+<div class="screen" id="screen-trips">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+    <div class="section-title" style="margin:0">Trips</div>
+    <button class="btn btn-primary btn-sm" id="btn-add-trip">＋ New Trip</button>
+  </div>
+  <div id="trips-content"></div>
+</div>
+
+<!-- DAY PLANNER -->
+<div class="screen" id="screen-planner">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+    <div class="section-title" style="margin:0">Day Planner</div>
+  </div>
+  <div id="no-trip-msg" class="empty" style="display:none">
+    <div class="ei">📅</div>
+    <p>Select a trip from the Trips tab to start planning outfits by day.</p>
+  </div>
+  <div id="planner-content"></div>
+</div>
+
+<!-- PACK THIS -->
+<div class="screen" id="screen-pack">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+    <div class="section-title" style="margin:0">Pack This 🧳</div>
+    <div style="display:flex;gap:7px">
+      <button class="btn btn-primary btn-sm" id="btn-add-manual-pack">＋ Add</button>
+      <button class="btn btn-secondary btn-sm" id="btn-uncheck-all">Reset</button>
+    </div>
+  </div>
+  <p class="hint" style="margin-bottom:10px">Auto-generated from your day plan — no duplicates. Tap to check off as you pack.</p>
+  <button class="btn btn-secondary btn-full" id="btn-toggle-history" style="margin-bottom:14px;font-size:.8rem">📋 View Past Packing Lists</button>
+  <div id="pack-history" style="display:none;margin-bottom:16px"></div>
+  <div id="pack-content"></div>
+</div>
+
+<!-- ESSENTIALS -->
+<div class="screen" id="screen-essentials">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+    <div class="section-title" style="margin:0">Essentials ✅</div>
+    <button class="btn btn-primary btn-sm" id="btn-add-essential">＋ Add</button>
+  </div>
+  <p class="hint" style="margin-bottom:12px">Items you always need regardless of destination. Tap to check off. Use AI suggestions for a trip-specific list.</p>
+  <button class="btn btn-secondary btn-full" id="btn-ai-suggest" style="margin-bottom:16px">✨ AI Packing Suggestions for This Trip</button>
+  <div id="essentials-content"></div>
+</div>
+
+<!-- SETTINGS -->
+<div class="screen" id="screen-settings">
+  <div class="section-title">Settings</div>
+
+  <div style="margin-bottom:20px">
+    <div class="label" style="margin-bottom:8px">Travelers</div>
+    <div id="settings-travelers"></div>
+    <button class="btn btn-secondary btn-full" id="btn-add-traveler">＋ Add Traveler</button>
+  </div>
+
+  <div style="margin-bottom:20px">
+    <div class="label" style="margin-bottom:4px">Anthropic API Key</div>
+    <p class="hint" style="margin-bottom:8px">Required for AI packing suggestions. Get yours free at platform.anthropic.com</p>
+    <div style="position:relative" class="field">
+      <input id="api-input" type="password" placeholder="sk-ant-…" autocomplete="off" spellcheck="false">
+      <button style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--fg3);font-size:1rem" id="api-toggle">👁</button>
+    </div>
+    <button class="btn btn-primary btn-full" id="api-save">Save API Key</button>
+  </div>
+
+  <div style="margin-bottom:20px">
+    <div class="label" style="margin-bottom:8px">Storage Used</div>
+    <div id="storage-meter-bar" style="height:10px;border-radius:5px;background:var(--warm2);overflow:hidden;margin-bottom:6px">
+      <div id="storage-meter-fill" style="height:100%;border-radius:5px;background:var(--sage);transition:width .4s"></div>
+    </div>
+    <div id="storage-meter-label" style="font-size:.78rem;color:var(--fg3)">Calculating…</div>
+  </div>
+
+  <div style="margin-bottom:20px">
+    <div class="label" style="margin-bottom:8px">Backup &amp; Export</div>
+    <button class="btn btn-secondary btn-full" id="btn-export">📤 Export All Data</button>
+    <button class="btn btn-secondary btn-full" id="btn-import-wrap">📥 Import Backup</button>
+    <input type="file" id="btn-import" accept=".json" style="display:none">
+  </div>
+
+  <div style="margin-bottom:20px">
+    <div class="card" style="font-size:.82rem;color:var(--fg2);line-height:1.6">
+      <strong>TripPack</strong> stores all data privately on this device. Photos are stored only here and never sent to any server. AI suggestions send only your trip details (not photos) to Anthropic's API. Works fully offline for all planning features.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ TAB BAR ═══════════════════ -->
+<nav class="tab-bar">
+  <button class="tab-btn active" data-screen="wardrobe"><span class="ti">👗</span>Wardrobe</button>
+  <button class="tab-btn" data-screen="trips"><span class="ti">✈️</span>Trips</button>
+  <button class="tab-btn" data-screen="planner"><span class="ti">📅</span>Planner</button>
+  <button class="tab-btn" data-screen="pack"><span class="ti">🧳</span>Pack This</button>
+  <button class="tab-btn" data-screen="essentials"><span class="ti">✅</span>Essentials</button>
+  <button class="tab-btn" data-screen="settings"><span class="ti">⚙️</span>Settings</button>
+</nav>
+
+<script>
+/* ═══════════════════ STORAGE ═══════════════════ */
+const K_TRAVELERS='tp_travelers_v1';
+const K_ACTIVE_T='tp_active_traveler_v1';
+const K_TRIPS='tp_trips_v1';
+const K_ACTIVE_TRIP='tp_active_trip_v1';
+const K_ESSENTIALS='tp_essentials_v1';
+const K_API='tp_api_v1';
+
+function load(k){try{return JSON.parse(localStorage.getItem(k))||null}catch{return null}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('Storage full — remove some photos');}}
+function uid(){return 'id'+Date.now()+Math.random().toString(36).slice(2,6)}
+function today(){return new Date().toISOString().slice(0,10)}
+function fmtDate(d){if(!d)return'';try{const[y,m,day]=d.split('-');return`${m}/${day}/${y}`}catch{return d}}
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+/* ═══════════════════ STATE ═══════════════════ */
+let travelers=load(K_TRAVELERS)||[];
+let activeTravelerId=load(K_ACTIVE_T)||null;
+let trips=load(K_TRIPS)||[];
+let activeTripId=load(K_ACTIVE_TRIP)||null;
+let essentials=load(K_ESSENTIALS)||getDefaultEssentials();
+
+function getActiveTraveler(){return travelers.find(t=>t.id===activeTravelerId)||travelers[0]||null}
+function getActiveTrip(){return trips.find(t=>t.id===activeTripId)||null}
+
+function getDefaultEssentials(){
+  return[
+    'Passport / ID','Phone charger','Medications','Travel insurance docs',
+    'Credit cards / cash','Earbuds / headphones','Umbrella / rain jacket',
+    'Sunscreen','Toiletries bag','Snacks for travel','Water bottle',
+    'Book / entertainment','Camera','Power bank','Plug adapter'
+  ].map(label=>({id:uid(),label,checked:false,custom:false}));
+}
+
+/* ═══════════════════ CATEGORIES ═══════════════════ */
+const CATS_F=['Dresses','Skirts','Jeans & Pants','Blouses & Tops','Sweaters','Jackets & Coats','Shoes','Jewelry & Accessories'];
+const CATS_M=['Jeans & Pants','Shirts','Polos','Sweaters','Jackets & Blazers','Shoes','Jewelry & Accessories'];
+const TIME_SLOTS=['Travel / Morning','Daytime','Evening / Dinner','Bedtime'];
+
+function getCats(gender){return gender==='m'?CATS_M:CATS_F}
+
+/* ═══════════════════ TOAST ═══════════════════ */
+function toast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('on');
+  setTimeout(()=>t.classList.remove('on'),2500);
+}
+
+/* ═══════════════════ PHOTO UTILS ═══════════════════ */
+function resizeToBase64(file,maxPx=600){
+  return new Promise(resolve=>{
+    const img=new Image();
+    const url=URL.createObjectURL(file);
+    img.onload=()=>{
+      const scale=Math.min(1,maxPx/Math.max(img.width,img.height));
+      const c=document.createElement('canvas');
+      c.width=img.width*scale;c.height=img.height*scale;
+      c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      URL.revokeObjectURL(url);
+      resolve(c.toDataURL('image/jpeg',.65));
+    };
+    img.src=url;
+  });
+}
+
+/* ═══════════════════ SHEET SYSTEM ═══════════════════ */
+let activeSheet=null;
+function openSheet(id){
+  if(activeSheet)closeSheet(activeSheet);
+  activeSheet=id;
+  document.getElementById('sheet-overlay').classList.add('on');
+  document.getElementById(id).classList.add('on');
+}
+function closeSheet(id){
+  document.getElementById(id)?.classList.remove('on');
+  document.getElementById('sheet-overlay').classList.remove('on');
+  activeSheet=null;
+}
+document.getElementById('sheet-overlay').addEventListener('click',()=>{if(activeSheet)closeSheet(activeSheet)});
+
+/* ═══════════════════ TAB NAV ═══════════════════ */
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('screen-'+btn.dataset.screen).classList.add('active');
+    const s=btn.dataset.screen;
+    if(s==='wardrobe')renderWardrobe();
+    if(s==='planner')renderPlanner();
+    if(s==='pack')renderPackList();
+    if(s==='essentials')renderEssentials();
+    if(s==='settings'){renderSettingsTravelers();updateStorageMeter();}
+  });
+});
+
+/* ═══════════════════ HEADER PILLS ═══════════════════ */
+function updatePills(){
+  const t=getActiveTraveler();
+  document.getElementById('traveler-pill-name').textContent=t?t.name:'Select';
+  const trip=getActiveTrip();
+  const tp=document.getElementById('trip-pill-btn');
+  if(trip){tp.style.display='flex';document.getElementById('trip-pill-name').textContent=trip.name;}
+  else{tp.style.display='none';}
+}
+document.getElementById('traveler-pill-btn').addEventListener('click',()=>{
+  // cycle through travelers
+  if(!travelers.length){openSheet('sh-traveler');return;}
+  const idx=travelers.findIndex(t=>t.id===activeTravelerId);
+  activeTravelerId=travelers[(idx+1)%travelers.length].id;
+  save(K_ACTIVE_T,activeTravelerId);
+  updatePills();renderWardrobe();
+  toast('Switched to '+getActiveTraveler().name);
+});
+document.getElementById('trip-pill-btn').addEventListener('click',()=>{
+  // cycle through trips
+  if(!trips.length)return;
+  const idx=trips.findIndex(t=>t.id===activeTripId);
+  activeTripId=trips[(idx+1)%trips.length].id;
+  save(K_ACTIVE_TRIP,activeTripId);
+  updatePills();
+  toast('Switched to '+getActiveTrip().name);
+});
+
+/* ═══════════════════ STORAGE METER ═══════════════════ */
+function updateStorageMeter(){
+  try{
+    let used=0;
+    for(let i=0;i<localStorage.length;i++){
+      const k=localStorage.key(i);
+      used+=(localStorage.getItem(k)||'').length*2;// UTF-16 bytes
+    }
+    const LIMIT=5*1024*1024;// 5 MB conservative estimate for Safari iOS
+    const pct=Math.min(100,Math.round(used/LIMIT*100));
+    const usedMB=(used/1024/1024).toFixed(2);
+    const fill=document.getElementById('storage-meter-fill');
+    const label=document.getElementById('storage-meter-label');
+    if(!fill||!label)return;
+    fill.style.width=pct+'%';
+    fill.style.background=pct>85?'#c0392b':pct>65?'#e67e22':'var(--sage)';
+    label.textContent=`${usedMB} MB used of ~5 MB (${pct}%)`;
+  }catch(e){}
+}
+
+/* ═══════════════════ TRAVELERS ═══════════════════ */
+function renderSettingsTravelers(){
+  const el=document.getElementById('settings-travelers');
+  if(!travelers.length){el.innerHTML='';return;}
+  el.innerHTML=travelers.map(t=>`
+    <div class="traveler-item" onclick="editTraveler('${t.id}')">
+      <div class="traveler-avatar">${(t.name||'?')[0].toUpperCase()}</div>
+      <div class="traveler-info">
+        <div class="traveler-name">${esc(t.name)}</div>
+        <div class="traveler-sub">${t.gender==='m'?'Man':'Woman'}</div>
+      </div>
+    </div>`).join('');
+}
+document.getElementById('btn-add-traveler').addEventListener('click',()=>openTravelerSheet(null));
+window.editTraveler=function(id){
+  const t=travelers.find(x=>x.id===id);if(t)openTravelerSheet(t);
+};
+function openTravelerSheet(t){
+  document.getElementById('sh-traveler-title').textContent=t?'Edit Traveler':'Add Traveler';
+  document.getElementById('t-id').value=t?.id||'';
+  document.getElementById('t-name').value=t?.name||'';
+  document.getElementById('t-gender').value=t?.gender||'f';
+  document.getElementById('t-delete').style.display=t?'block':'none';
+  openSheet('sh-traveler');
+}
+document.getElementById('t-save').addEventListener('click',()=>{
+  const name=document.getElementById('t-name').value.trim();
+  if(!name){toast('Please enter a name');return;}
+  const id=document.getElementById('t-id').value;
+  const data={id:id||uid(),name,gender:document.getElementById('t-gender').value,wardrobe:[]};
+  if(id){
+    const i=travelers.findIndex(x=>x.id===id);
+    if(i>=0){data.wardrobe=travelers[i].wardrobe||[];travelers[i]=data;}
+  } else {
+    travelers.push(data);
+    if(!activeTravelerId){activeTravelerId=data.id;save(K_ACTIVE_T,activeTravelerId);}
+  }
+  save(K_TRAVELERS,travelers);
+  updatePills();closeSheet('sh-traveler');renderSettingsTravelers();renderWardrobe();
+  toast(id?'Updated':'Traveler added');
+});
+document.getElementById('t-delete').addEventListener('click',()=>{
+  const id=document.getElementById('t-id').value;
+  if(!confirm('Remove this traveler and all their wardrobe items?'))return;
+  travelers=travelers.filter(x=>x.id!==id);
+  if(activeTravelerId===id)activeTravelerId=travelers[0]?.id||null;
+  save(K_TRAVELERS,travelers);save(K_ACTIVE_T,activeTravelerId);
+  updatePills();closeSheet('sh-traveler');renderSettingsTravelers();renderWardrobe();
+  toast('Traveler removed');
+});
+
+/* ═══════════════════ WARDROBE ═══════════════════ */
+function getTravelerWardrobe(){
+  const t=getActiveTraveler();return t?t.wardrobe||[]:[];
+}
+function saveWardrobe(items){
+  const t=getActiveTraveler();if(!t)return;
+  t.wardrobe=items;save(K_TRAVELERS,travelers);
+}
+
+function getPackedWardrobeIds(){
+  const trip=getActiveTrip();
+  const ids=new Set();
+  if(!trip)return ids;
+  Object.values(trip.days||{}).forEach(dayData=>{
+    TIME_SLOTS.forEach(slot=>{
+      const slotKey=slot.replace(/[^a-z]/gi,'_');
+      (dayData[slotKey]||[]).forEach(id=>ids.add(id));
+    });
+  });
+  return ids;
+}
+
+function renderWardrobe(){
+  const t=getActiveTraveler();
+  const el=document.getElementById('wardrobe-content');
+  if(!t){
+    el.innerHTML='<div class="empty"><div class="ei">👗</div><p>Add a traveler in Settings first, then photograph their clothing items.</p></div>';
+    return;
+  }
+  const wardrobe=t.wardrobe||[];
+  const cats=getCats(t.gender);
+  if(!wardrobe.length){
+    el.innerHTML='<div class="empty"><div class="ei">👗</div><p>No items yet for '+esc(t.name)+'.<br>Tap + Add to photograph clothing items.</p></div>';
+    return;
+  }
+  const packedIds=getPackedWardrobeIds();
+  el.innerHTML=cats.map(cat=>{
+    const items=wardrobe.filter(w=>w.cat===cat);
+    if(!items.length)return'';
+    return`<div class="wardrobe-category">
+      <div class="wardrobe-category-title">${esc(cat)}</div>
+      <div class="wardrobe-grid">
+        ${items.map(w=>{
+          const packed=packedIds.has(w.id);
+          return`<div class="wardrobe-item${packed?' packed':''}" onclick="editWardrobeItem('${w.id}')">
+            ${w.photo?`<img src="${w.photo}" alt="${esc(w.name)}" loading="lazy">`:'<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:2rem">👗</div>'}
+            <div class="wi-label">${esc(w.name)}</div>
+            ${packed?'<div style="position:absolute;top:5px;right:5px;background:#f0c000;color:#333;border-radius:10px;font-size:.6rem;font-weight:700;padding:2px 6px;line-height:1.4">✓ Packed</div>':''}
+            ${w.photo?`<button class="wi-expand" onclick="event.stopPropagation();openPV('${w.photo}')">🔍</button>`:''}
+          </div>`;
+        }).join('')}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+document.getElementById('btn-add-clothing').addEventListener('click',()=>openWardrobeAddSheet(null));
+window.editWardrobeItem=function(id){
+  const w=getTravelerWardrobe().find(x=>x.id===id);
+  if(w)openWardrobeAddSheet(w);
+};
+
+let wiPhotoData=null;
+function openWardrobeAddSheet(w){
+  wiPhotoData=w?.photo||null;
+  const t=getActiveTraveler();
+  const cats=t?getCats(t.gender):CATS_F;
+  const catSel=document.getElementById('wi-cat');
+  catSel.innerHTML=cats.map(c=>`<option>${c}</option>`).join('');
+  document.getElementById('wi-id').value=w?.id||'';
+  document.getElementById('wi-name').value=w?.name||'';
+  if(w?.cat)catSel.value=w.cat;
+  document.getElementById('wi-color').value=w?.color||'';
+  const preview=document.getElementById('wi-preview');
+  if(w?.photo){preview.src=w.photo;preview.style.display='block';}
+  else{preview.style.display='none';}
+  document.getElementById('wi-delete').style.display=w?'block':'none';
+  openSheet('sh-wardrobe-add');
+}
+document.getElementById('wi-photo-area').addEventListener('click',()=>document.getElementById('wi-photo-input').click());
+document.getElementById('wi-photo-input').addEventListener('change',async e=>{
+  const file=e.target.files[0];if(!file)return;
+  const data=await resizeToBase64(file);
+  wiPhotoData=data;
+  const p=document.getElementById('wi-preview');
+  p.src=data;p.style.display='block';
+  e.target.value='';toast('Photo captured');
+});
+document.getElementById('wi-save').addEventListener('click',()=>{
+  const name=document.getElementById('wi-name').value.trim();
+  if(!name){toast('Please enter a name');return;}
+  const id=document.getElementById('wi-id').value;
+  const item={id:id||uid(),name,cat:document.getElementById('wi-cat').value,color:document.getElementById('wi-color').value.trim(),photo:wiPhotoData};
+  let wardrobe=getTravelerWardrobe();
+  if(id){const i=wardrobe.findIndex(x=>x.id===id);if(i>=0)wardrobe[i]=item;}
+  else wardrobe.push(item);
+  saveWardrobe(wardrobe);
+  closeSheet('sh-wardrobe-add');renderWardrobe();toast('Item saved');
+});
+document.getElementById('wi-delete').addEventListener('click',()=>{
+  const id=document.getElementById('wi-id').value;
+  saveWardrobe(getTravelerWardrobe().filter(x=>x.id!==id));
+  closeSheet('sh-wardrobe-add');renderWardrobe();toast('Removed');
+});
+
+/* ═══════════════════ TRIPS ═══════════════════ */
+function renderTrips(){
+  const el=document.getElementById('trips-content');
+  if(!trips.length){
+    el.innerHTML='<div class="empty"><div class="ei">✈️</div><p>No trips yet.<br>Tap + New Trip to get started.</p></div>';
+    return;
+  }
+  el.innerHTML=trips.map(tr=>`
+    <div class="trip-card" onclick="selectTrip('${tr.id}')">
+      <div class="trip-card-header">
+        <div class="trip-card-name">${esc(tr.name)}</div>
+        <div class="trip-card-dates">📍 ${esc(tr.dest||'')} · ${fmtDate(tr.start)} – ${fmtDate(tr.end)}</div>
+      </div>
+      <div class="trip-card-body">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div class="trip-card-meta">${tr.activities?'🎯 '+esc(tr.activities.slice(0,60))+(tr.activities.length>60?'…':''):''}</div>
+          <button class="btn btn-secondary btn-sm" onclick="event.stopPropagation();editTrip('${tr.id}')">Edit</button>
+        </div>
+        ${tr.id===activeTripId?'<div style="margin-top:8px;font-size:.75rem;color:var(--teal);font-weight:600">✓ Active trip</div>':''}
+      </div>
+    </div>`).join('');
+}
+
+window.selectTrip=function(id){
+  activeTripId=id;save(K_ACTIVE_TRIP,activeTripId);
+  updatePills();renderTrips();toast('Trip selected: '+getActiveTrip()?.name);
+};
+document.getElementById('btn-add-trip').addEventListener('click',()=>openTripSheet(null));
+document.getElementById('tr-name').addEventListener('input',()=>{
+  const dest=document.getElementById('tr-dest');
+  if(!dest.value.trim())dest.value=document.getElementById('tr-name').value;
+});
+window.editTrip=function(id){
+  const t=trips.find(x=>x.id===id);if(t)openTripSheet(t);
+};
+function openTripSheet(t){
+  document.getElementById('sh-trip-title').textContent=t?'Edit Trip':'New Trip';
+  document.getElementById('tr-id').value=t?.id||'';
+  document.getElementById('tr-name').value=t?.name||'';
+  document.getElementById('tr-start').value=t?.start||today();
+  document.getElementById('tr-end').value=t?.end||'';
+  document.getElementById('tr-dest').value=t?.dest||'';
+  document.getElementById('tr-activities').value=t?.activities||'';
+  document.getElementById('tr-delete').style.display=t?'block':'none';
+  document.getElementById('tr-duplicate').style.display=t?'block':'none';
+  openSheet('sh-trip');
+}
+document.getElementById('tr-save').addEventListener('click',()=>{
+  const name=document.getElementById('tr-name').value.trim();
+  if(!name){toast('Please enter a trip name');return;}
+  const id=document.getElementById('tr-id').value;
+  const start=document.getElementById('tr-start').value;
+  const end=document.getElementById('tr-end').value;
+  const trip={
+    id:id||uid(),name,start,end,
+    dest:document.getElementById('tr-dest').value.trim(),
+    activities:document.getElementById('tr-activities').value.trim(),
+    days:{},weatherPhoto:null
+  };
+  if(id){
+    const i=trips.findIndex(x=>x.id===id);
+    if(i>=0){trip.days=trips[i].days||{};trip.weatherPhoto=trips[i].weatherPhoto||null;trips[i]=trip;}
+  } else {
+    trips.push(trip);
+    if(!activeTripId){activeTripId=trip.id;save(K_ACTIVE_TRIP,activeTripId);}
+  }
+  save(K_TRIPS,trips);updatePills();closeSheet('sh-trip');renderTrips();toast(id?'Trip updated':'Trip added');
+  // Auto-fetch weather if destination set and no photo override
+  const savedTrip=trips.find(x=>x.id===trip.id);
+  if(savedTrip&&savedTrip.dest&&!savedTrip.weatherPhoto){
+    fetchWeatherForTrip(savedTrip);
+  }
+});
+document.getElementById('tr-duplicate').addEventListener('click',()=>{
+  const id=document.getElementById('tr-id').value;
+  const src=trips.find(x=>x.id===id);if(!src)return;
+  document.getElementById('dup-source-id').value=id;
+  document.getElementById('dup-name').value=src.name+' (Copy)';
+  document.getElementById('dup-start').value=src.start||today();
+  document.getElementById('dup-end').value=src.end||'';
+  closeSheet('sh-trip');
+  setTimeout(()=>openSheet('sh-dup-trip'),300);
+});
+document.getElementById('dup-save').addEventListener('click',()=>{
+  const srcId=document.getElementById('dup-source-id').value;
+  const src=trips.find(x=>x.id===srcId);if(!src)return;
+  const name=document.getElementById('dup-name').value.trim();
+  if(!name){toast('Please enter a name');return;}
+  const newTrip=JSON.parse(JSON.stringify(src));
+  newTrip.id=uid();
+  newTrip.name=name;
+  newTrip.start=document.getElementById('dup-start').value;
+  newTrip.end=document.getElementById('dup-end').value;
+  newTrip.packChecked={};
+  newTrip.manualItems=JSON.parse(JSON.stringify(src.manualItems||[])).map(m=>({...m,id:uid(),checked:false}));
+  trips.push(newTrip);
+  activeTripId=newTrip.id;
+  save(K_TRIPS,trips);save(K_ACTIVE_TRIP,activeTripId);
+  updatePills();closeSheet('sh-dup-trip');renderTrips();toast('Trip duplicated ✓');
+});
+document.getElementById('tr-delete').addEventListener('click',()=>{
+  const id=document.getElementById('tr-id').value;
+  if(!confirm('Delete this trip and all its day plans?'))return;
+  trips=trips.filter(x=>x.id!==id);
+  if(activeTripId===id)activeTripId=trips[0]?.id||null;
+  save(K_TRIPS,trips);save(K_ACTIVE_TRIP,activeTripId);
+  updatePills();closeSheet('sh-trip');renderTrips();toast('Trip deleted');
+});
+
+/* ═══════════════════ DAY PLANNER ═══════════════════ */
+let plannerDay=null;
+
+function getDaysBetween(start,end){
+  const days=[];
+  if(!start)return days;
+  const s=new Date(start+'T00:00:00');
+  const e=end?new Date(end+'T00:00:00'):s;
+  for(let d=new Date(s);d<=e;d.setDate(d.getDate()+1)){
+    days.push(d.toISOString().slice(0,10));
+  }
+  return days;
+}
+
+/* ═══════════════════ OPEN-METEO WEATHER ═══════════════════ */
+// WMO weather code → [emoji, label]
+function wmoDesc(code){
+  if(code===0)return['☀️','Clear'];
+  if(code<=2)return['⛅','Partly Cloudy'];
+  if(code===3)return['☁️','Overcast'];
+  if(code<=49)return['🌫️','Fog'];
+  if(code<=59)return['🌦️','Drizzle'];
+  if(code<=69)return['🌧️','Rain'];
+  if(code<=79)return['❄️','Snow'];
+  if(code<=84)return['🌧️','Showers'];
+  if(code<=99)return['⛈️','Thunderstorm'];
+  return['🌡️','Unknown'];
+}
+
+async function fetchWeatherForTrip(trip){
+  if(!trip||!trip.dest)return;
+  try{
+    // Step 1: geocode city name
+    const geoRes=await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(trip.dest)}&count=1&language=en&format=json`);
+    if(!geoRes.ok)return;
+    const geoData=await geoRes.json();
+    const loc=geoData.results?.[0];
+    if(!loc)return;
+
+    // Step 2: fetch 7-day daily forecast
+    const startDate=trip.start||new Date().toISOString().slice(0,10);
+    const end=new Date(startDate);end.setDate(end.getDate()+6);
+    const endDate=end.toISOString().slice(0,10);
+    const wxRes=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${loc.latitude}&longitude=${loc.longitude}&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weathercode&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=auto&start_date=${startDate}&end_date=${endDate}`);
+    if(!wxRes.ok)return;
+    const wx=await wxRes.json();
+    const daily=wx.daily;
+    if(!daily||!daily.time)return;
+
+    trip.weatherData={fetched:new Date().toISOString(),city:loc.name,country:loc.country_code,days:daily.time.map((d,i)=>({
+      date:d,
+      hi:Math.round(daily.temperature_2m_max[i]),
+      lo:Math.round(daily.temperature_2m_min[i]),
+      precip:daily.precipitation_probability_max[i]??0,
+      code:daily.weathercode[i]??0
+    }))};
+    save(K_TRIPS,trips);
+  }catch(e){console.warn('Weather fetch failed',e);}
+}
+
+function renderPlanner(){
+  const trip=getActiveTrip();
+  const noMsg=document.getElementById('no-trip-msg');
+  const content=document.getElementById('planner-content');
+  if(!trip){noMsg.style.display='block';content.innerHTML='';return;}
+  noMsg.style.display='none';
+
+  const days=getDaysBetween(trip.start,trip.end);
+  if(!days.length){content.innerHTML='<div class="empty"><div class="ei">📅</div><p>No days found — check your trip dates.</p></div>';return;}
+  if(!plannerDay)plannerDay=days[0];
+
+  // Weather section — auto forecast or photo override
+  let weatherHtml='';
+  if(trip.weatherPhoto){
+    // User uploaded a photo — show it (takes precedence)
+    weatherHtml=`<div style="margin-bottom:14px">
+      <div class="label" style="margin-bottom:6px">Forecast Photo</div>
+      <img src="${trip.weatherPhoto}" class="weather-img" onclick="openPV('${trip.weatherPhoto}')" style="cursor:pointer">
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-secondary btn-sm" id="btn-change-weather">Change Photo</button>
+        <button class="btn btn-secondary btn-sm" id="btn-clear-weather-photo" style="color:#c0392b">Use Auto Forecast</button>
+      </div>
+    </div>`;
+  } else if(trip.weatherData && trip.weatherData.days && trip.weatherData.days.length){
+    // Auto forecast from Open-Meteo
+    const wd=trip.weatherData;
+    const fetchedAgo=wd.fetched?Math.round((Date.now()-new Date(wd.fetched).getTime())/3600000):null;
+    const staleNote=fetchedAgo!==null&&fetchedAgo>=12?`<span style="font-size:.7rem;color:var(--fg3)"> · Updated ${fetchedAgo}h ago</span>`:'';
+    const cards=wd.days.map(d=>{
+      const dt=new Date(d.date+'T00:00:00');
+      const dow=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dt.getDay()];
+      const mon=dt.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+      const [ico]=wmoDesc(d.code);
+      return`<div style="flex:0 0 auto;text-align:center;background:var(--warm);border-radius:10px;padding:8px 10px;min-width:62px">
+        <div style="font-size:.7rem;font-weight:600;color:var(--fg2)">${dow}</div>
+        <div style="font-size:.65rem;color:var(--fg3)">${mon}</div>
+        <div style="font-size:1.5rem;margin:4px 0">${ico}</div>
+        <div style="font-size:.75rem;font-weight:700">${d.hi}°</div>
+        <div style="font-size:.7rem;color:var(--fg3)">${d.lo}°</div>
+        ${d.precip>0?`<div style="font-size:.65rem;color:#3498db;margin-top:2px">💧${d.precip}%</div>`:''}
+      </div>`;
+    }).join('');
+    weatherHtml=`<div style="margin-bottom:16px">
+      <div class="label" style="margin-bottom:6px">${wd.city}, ${wd.country} Forecast${staleNote}</div>
+      <div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory">
+        ${cards}
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <button class="btn btn-secondary btn-sm" id="btn-refresh-weather">↻ Refresh</button>
+        <button class="btn btn-secondary btn-sm" id="btn-upload-weather-override">Upload Photo Instead</button>
+      </div>
+      <input type="file" id="weather-photo-input" accept="image/*" style="display:none">
+    </div>`;
+  } else {
+    // No forecast yet — show fetch prompt if destination set, else upload prompt
+    if(trip.dest){
+      weatherHtml=`<div class="weather-upload" id="weather-upload-area" style="cursor:default">
+        <div style="font-size:1.8rem">🌤</div>
+        <p id="wx-fetch-status">Fetching forecast for ${trip.dest}…</p>
+        <input type="file" id="weather-photo-input" accept="image/*" style="display:none">
+      </div>`;
+    } else {
+      weatherHtml=`<div class="weather-upload" id="weather-upload-area">
+        <div style="font-size:1.8rem">🌤</div>
+        <p>Add a destination to your trip for auto forecast, or tap to upload a screenshot</p>
+        <input type="file" id="weather-photo-input" accept="image/*" style="display:none">
+      </div>`;
+    }
+  }
+
+  // Day tabs
+  const dayLabels=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const tabsHtml=`<div class="day-tabs">${days.map((d,i)=>{
+    const dt=new Date(d+'T00:00:00');
+    const dow=dayLabels[dt.getDay()];
+    const dm=dt.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+    return`<button class="day-tab${d===plannerDay?' active':''}" data-day="${d}">${dow}<br><span style="font-size:.7rem">${dm}</span></button>`;
+  }).join('')}</div>`;
+
+  // Slots for selected day
+  const dayData=(trip.days[plannerDay]||{});
+  const slotsHtml=TIME_SLOTS.map(slot=>{
+    const slotKey=slot.replace(/[^a-z]/gi,'_');
+    const items=dayData[slotKey]||[];
+    const thumbs=items.map(itemId=>{
+      const w=getTravelerWardrobe().find(x=>x.id===itemId);
+      if(!w)return'';
+      return`<div class="outfit-thumb" ${w.photo?`onclick="openPV('${w.photo}')" style="cursor:pointer"`:''}title="${esc(w.name)}">
+        ${w.photo?`<img src="${w.photo}" alt="${esc(w.name)}">`:'<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:1.2rem">👗</div>'}
+        <button class="rm" data-slot="${slotKey}" data-wid="${w.id}" onclick="event.stopPropagation()">✕</button>
+      </div>`;
+    }).join('');
+    return`<div class="time-slot">
+      <div class="time-slot-title">${esc(slot)}</div>
+      <div class="outfit-row">
+        ${thumbs}
+        <div class="outfit-add" data-slot="${slotKey}">＋</div>
+      </div>
+    </div>`;
+  }).join('');
+
+  content.innerHTML=weatherHtml+tabsHtml+`<div id="day-slots">${slotsHtml}</div>`;
+
+  // Wire day tabs
+  content.querySelectorAll('.day-tab').forEach(btn=>{
+    btn.addEventListener('click',()=>{plannerDay=btn.dataset.day;renderPlanner();});
+  });
+
+  // Wire weather controls
+  // Helper: photo upload handler
+  function wireWeatherPhotoInput(inputEl){
+    inputEl?.addEventListener('change',async e=>{
+      const file=e.target.files[0];if(!file)return;
+      const data=await resizeToBase64(file,1200);
+      trip.weatherPhoto=data;save(K_TRIPS,trips);renderPlanner();toast('Forecast photo saved');
+      e.target.value='';
+    });
+  }
+
+  if(trip.weatherPhoto){
+    // Change photo button
+    content.querySelector('#btn-change-weather')?.addEventListener('click',()=>{
+      const inp=document.createElement('input');inp.type='file';inp.accept='image/*';
+      wireWeatherPhotoInput(inp);inp.click();
+    });
+    // Clear photo → go back to auto forecast
+    content.querySelector('#btn-clear-weather-photo')?.addEventListener('click',()=>{
+      trip.weatherPhoto=null;save(K_TRIPS,trips);renderPlanner();
+      if(trip.dest&&!trip.weatherData)fetchWeatherForTrip(trip).then(()=>renderPlanner());
+    });
+  } else if(trip.weatherData){
+    // Refresh button
+    content.querySelector('#btn-refresh-weather')?.addEventListener('click',async()=>{
+      toast('Refreshing…');
+      await fetchWeatherForTrip(trip);renderPlanner();toast('Forecast refreshed');
+    });
+    // Upload photo override
+    content.querySelector('#btn-upload-weather-override')?.addEventListener('click',()=>{
+      content.querySelector('#weather-photo-input')?.click();
+    });
+    wireWeatherPhotoInput(content.querySelector('#weather-photo-input'));
+  } else {
+    // No forecast yet
+    if(trip.dest){
+      // Auto-fetch on first planner view if no data yet
+      fetchWeatherForTrip(trip).then(()=>{
+        const statusEl=content.querySelector('#wx-fetch-status');
+        if(statusEl)renderPlanner();// re-render with data
+      });
+    } else {
+      content.querySelector('#weather-upload-area')?.addEventListener('click',()=>content.querySelector('#weather-photo-input')?.click());
+    }
+    wireWeatherPhotoInput(content.querySelector('#weather-photo-input'));
+  }
+
+  // Wire add outfit buttons
+  content.querySelectorAll('.outfit-add').forEach(btn=>{
+    btn.addEventListener('click',()=>openWardrobePicker(btn.dataset.slot));
+  });
+
+  // Wire remove buttons
+  content.querySelectorAll('.rm').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.stopPropagation();
+      const slot=btn.dataset.slot;const wid=btn.dataset.wid;
+      const trip=getActiveTrip();if(!trip)return;
+      if(!trip.days[plannerDay])return;
+      trip.days[plannerDay][slot]=(trip.days[plannerDay][slot]||[]).filter(x=>x!==wid);
+      save(K_TRIPS,trips);renderPlanner();
+    });
+  });
+}
+
+/* ═══════════════════ WARDROBE PICKER ═══════════════════ */
+let pickerSlot=null;
+let pickerSelected=[];
+
+function openWardrobePicker(slot){
+  pickerSlot=slot;
+  const trip=getActiveTrip();
+  const existing=trip?.days?.[plannerDay]?.[slot]||[];
+  pickerSelected=[...existing];
+
+  const wardrobe=getTravelerWardrobe();
+  const t=getActiveTraveler();
+  const cats=t?getCats(t.gender):CATS_F;
+  const content=document.getElementById('wp-content');
+  const packedIds=getPackedWardrobeIds();
+
+  if(!wardrobe.length){
+    content.innerHTML='<div class="empty"><div class="ei">👗</div><p>No wardrobe items yet.<br>Go to Wardrobe tab to add clothing.</p></div>';
+  } else {
+    content.innerHTML=cats.map(cat=>{
+      const items=wardrobe.filter(w=>w.cat===cat);
+      if(!items.length)return'';
+      return`<div class="wp-cat-title">${esc(cat)}</div>
+        <div class="wp-grid">${items.map(w=>{
+          const isPacked=packedIds.has(w.id)&&!pickerSelected.includes(w.id);
+          return`<div class="wp-item${pickerSelected.includes(w.id)?' selected':''}" data-wid="${w.id}" style="position:relative">
+            ${w.photo?`<img src="${w.photo}" alt="${esc(w.name)}">`:'<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:2rem">👗</div>'}
+            <div class="wi-label">${esc(w.name)}</div>
+            ${isPacked?'<div style="position:absolute;top:4px;right:4px;background:#f0c000;color:#333;border-radius:8px;font-size:.55rem;font-weight:700;padding:2px 5px;line-height:1.4">✓ Packed</div>':''}
+          </div>`;
+        }).join('')}
+        </div>`;
+    }).join('');
+
+    content.querySelectorAll('.wp-item').forEach(el=>{
+      el.addEventListener('click',()=>{
+        const wid=el.dataset.wid;
+        if(pickerSelected.includes(wid)){
+          pickerSelected=pickerSelected.filter(x=>x!==wid);
+          el.classList.remove('selected');
+        } else {
+          pickerSelected.push(wid);
+          el.classList.add('selected');
+        }
+      });
+    });
+  }
+  openSheet('sh-wp');
+}
+
+document.getElementById('wp-done').addEventListener('click',()=>{
+  const trip=getActiveTrip();if(!trip)return;
+  if(!trip.days[plannerDay])trip.days[plannerDay]={};
+  trip.days[plannerDay][pickerSlot]=pickerSelected;
+  save(K_TRIPS,trips);closeSheet('sh-wp');renderPlanner();toast('Outfit updated');
+});
+
+/* ═══════════════════ PACK LIST ═══════════════════ */
+function renderPackList(){
+  const trip=getActiveTrip();
+  const el=document.getElementById('pack-content');
+  if(!trip){
+    el.innerHTML='<div class="empty"><div class="ei">🧳</div><p>Select a trip to see your auto-generated packing list.</p></div>';
+    return;
+  }
+  // Build unique set from all days + all slots
+  const seenIds=new Set();
+  const packedItems=[];
+  const days=getDaysBetween(trip.start,trip.end);
+  days.forEach(day=>{
+    const dayData=trip.days[day]||{};
+    TIME_SLOTS.forEach(slot=>{
+      const slotKey=slot.replace(/[^a-z]/gi,'_');
+      (dayData[slotKey]||[]).forEach(wid=>{
+        if(!seenIds.has(wid)){
+          seenIds.add(wid);
+          const w=getTravelerWardrobe().find(x=>x.id===wid);
+          if(w)packedItems.push(w);
+        }
+      });
+    });
+  });
+
+  // Load checked state and manual items from trip
+  if(!trip.packChecked)trip.packChecked={};
+  if(!trip.manualItems)trip.manualItems=[];
+
+  // Group wardrobe items by category
+  const t=getActiveTraveler();
+  const cats=t?getCats(t.gender):CATS_F;
+  const allCats=[...cats,'Manual Items'];
+  const byCat={};
+  packedItems.forEach(w=>{
+    if(!byCat[w.cat])byCat[w.cat]=[];
+    byCat[w.cat].push(w);
+  });
+
+  const totalCount=packedItems.length+trip.manualItems.length;
+  if(!totalCount){
+    el.innerHTML='<div class="empty"><div class="ei">🧳</div><p>No items yet.<br>Use the Day Planner to assign outfits, or tap + Add to write in items manually.</p></div>';
+    return;
+  }
+
+  // Render wardrobe items
+  const wardrobeHtml=allCats.filter(c=>byCat[c]?.length).map(cat=>`
+    <div class="pack-section">
+      <div class="pack-section-title">${esc(cat)}</div>
+      ${byCat[cat].map(w=>{
+        const checked=!!trip.packChecked[w.id];
+        return`<div class="pack-item${checked?' checked':''}" data-wid="${w.id}">
+          <div class="pack-check">${checked?'✓':''}</div>
+          ${w.photo?`<div class="pack-thumb" data-photo="${w.photo}"><img src="${w.photo}" alt="${esc(w.name)}"></div>`:''}
+          <div class="pack-label">${esc(w.name)}${w.color?' <span style="color:var(--fg3);font-size:.8rem">· '+esc(w.color)+'</span>':''}</div>
+        </div>`;
+      }).join('')}
+    </div>`).join('');
+
+  // Render manual items
+  const manualHtml=trip.manualItems.length?`
+    <div class="pack-section">
+      <div class="pack-section-title">Added Manually</div>
+      ${trip.manualItems.map(m=>{
+        const checked=!!trip.packChecked['m_'+m.id];
+        return`<div class="pack-item${checked?' checked':''}" data-mid="${m.id}">
+          <div class="pack-check">${checked?'✓':''}</div>
+          <div class="pack-label">${esc(m.name)}</div>
+          <button style="background:none;border:none;color:var(--fg3);font-size:.85rem;padding:4px 6px;flex-shrink:0" data-del-mid="${m.id}">✕</button>
+        </div>`;
+      }).join('')}
+    </div>`:'';
+
+  el.innerHTML=`<div style="font-size:.82rem;color:var(--fg3);margin-bottom:14px">${totalCount} items total</div>`+wardrobeHtml+manualHtml;
+
+  el.querySelectorAll('.pack-thumb').forEach(thumb=>{
+    thumb.style.cursor='pointer';
+    thumb.addEventListener('click',e=>{
+      e.stopPropagation();
+      openPV(thumb.dataset.photo);
+    });
+  });
+  el.querySelectorAll('.pack-item[data-wid]').forEach(item=>{
+    item.addEventListener('click',e=>{
+      if(e.target.closest('.pack-thumb'))return;
+      const wid=item.dataset.wid;
+      trip.packChecked[wid]=!trip.packChecked[wid];
+      save(K_TRIPS,trips);renderPackList();
+    });
+  });
+  el.querySelectorAll('.pack-item[data-mid]').forEach(item=>{
+    item.addEventListener('click',e=>{
+      if(e.target.dataset.delMid)return;
+      const mid='m_'+item.dataset.mid;
+      trip.packChecked[mid]=!trip.packChecked[mid];
+      save(K_TRIPS,trips);renderPackList();
+    });
+  });
+  el.querySelectorAll('[data-del-mid]').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.stopPropagation();
+      trip.manualItems=trip.manualItems.filter(m=>m.id!==btn.dataset.delMid);
+      save(K_TRIPS,trips);renderPackList();
+    });
+  });
+}
+
+// History panel
+let historyVisible=false;
+document.getElementById('btn-toggle-history').addEventListener('click',()=>{
+  historyVisible=!historyVisible;
+  document.getElementById('btn-toggle-history').textContent=historyVisible?'🔼 Hide Past Packing Lists':'📋 View Past Packing Lists';
+  renderPackHistory();
+  document.getElementById('pack-history').style.display=historyVisible?'block':'none';
+});
+
+function renderPackHistory(){
+  const el=document.getElementById('pack-history');
+  const pastTrips=trips.filter(t=>t.id!==activeTripId&&(t.packChecked&&Object.keys(t.packChecked).length||t.manualItems?.length));
+  if(!pastTrips.length){
+    el.innerHTML='<div class="card" style="font-size:.84rem;color:var(--fg3)">No past packing lists yet. Lists from completed trips will appear here.</div>';
+    return;
+  }
+  el.innerHTML=pastTrips.map(t=>{
+    const checkedCount=Object.values(t.packChecked||{}).filter(Boolean).length;
+    const manualCount=(t.manualItems||[]).length;
+    return`<div class="card" style="margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div style="font-weight:600;font-size:.9rem">${esc(t.name)}</div>
+          <div style="font-size:.75rem;color:var(--fg3);margin-top:2px">${fmtDate(t.start)}${t.end?' – '+fmtDate(t.end):''} · ${checkedCount} packed, ${manualCount} manual</div>
+        </div>
+        <button class="btn btn-secondary btn-sm" onclick="dupFromHistory('${t.id}')">📋 Reuse</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+window.dupFromHistory=function(id){
+  const src=trips.find(x=>x.id===id);if(!src)return;
+  document.getElementById('dup-source-id').value=id;
+  document.getElementById('dup-name').value=src.name+' (Copy)';
+  document.getElementById('dup-start').value=src.start||today();
+  document.getElementById('dup-end').value=src.end||'';
+  openSheet('sh-dup-trip');
+};
+
+// Manual pack item
+document.getElementById('btn-add-manual-pack').addEventListener('click',()=>{
+  const trip=getActiveTrip();if(!trip){toast('Select a trip first');return;}
+  document.getElementById('mp-name').value='';
+  openSheet('sh-manual-pack');
+});
+document.getElementById('mp-save').addEventListener('click',()=>{
+  const name=document.getElementById('mp-name').value.trim();
+  if(!name){toast('Please enter an item name');return;}
+  const trip=getActiveTrip();if(!trip)return;
+  if(!trip.manualItems)trip.manualItems=[];
+  trip.manualItems.push({id:uid(),name,cat:document.getElementById('mp-cat').value});
+  save(K_TRIPS,trips);closeSheet('sh-manual-pack');renderPackList();toast('Item added');
+});
+
+document.getElementById('btn-uncheck-all').addEventListener('click',()=>{
+  const trip=getActiveTrip();if(!trip)return;
+  trip.packChecked={};save(K_TRIPS,trips);renderPackList();toast('Reset ✓');
+});
+
+/* ═══════════════════ ESSENTIALS ═══════════════════ */
+function renderEssentials(){
+  const el=document.getElementById('essentials-content');
+  if(!essentials.length){el.innerHTML='<div class="empty"><div class="ei">✅</div><p>No essentials yet.</p></div>';return;}
+  el.innerHTML=essentials.map(e=>`
+    <div class="essential-item${e.checked?' checked':''}" data-eid="${e.id}">
+      <div class="essential-check" data-eid="${e.id}">${e.checked?'✓':''}</div>
+      <div class="essential-label">${esc(e.label)}</div>
+      <button class="essential-delete" data-eid="${e.id}">✕</button>
+    </div>`).join('');
+
+  el.querySelectorAll('.essential-check').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const e=essentials.find(x=>x.id===btn.dataset.eid);
+      if(e){e.checked=!e.checked;save(K_ESSENTIALS,essentials);renderEssentials();}
+    });
+  });
+  el.querySelectorAll('.essential-delete').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.stopPropagation();
+      essentials=essentials.filter(x=>x.id!==btn.dataset.eid);
+      save(K_ESSENTIALS,essentials);renderEssentials();
+    });
+  });
+}
+
+document.getElementById('btn-add-essential').addEventListener('click',()=>{
+  document.getElementById('ess-input').value='';
+  openSheet('sh-essential');
+});
+document.getElementById('ess-save').addEventListener('click',()=>{
+  const val=document.getElementById('ess-input').value.trim();
+  if(!val){toast('Please enter an item');return;}
+  essentials.push({id:uid(),label:val,checked:false,custom:true});
+  save(K_ESSENTIALS,essentials);closeSheet('sh-essential');renderEssentials();toast('Added');
+});
+
+/* ═══════════════════ AI SUGGESTIONS ═══════════════════ */
+document.getElementById('btn-ai-suggest').addEventListener('click',async()=>{
+  const trip=getActiveTrip();
+  const key=load(K_API);
+  if(!key){toast('Add your API key in Settings first');return;}
+  if(!trip){toast('Select a trip first');return;}
+
+  const content=document.getElementById('ai-content');
+  content.textContent='✨ Generating suggestions…';
+  openSheet('sh-ai');
+
+  const days=getDaysBetween(trip.start,trip.end).length;
+  const prompt=`A traveler is going to ${trip.dest||'an unknown destination'} for ${days} days starting ${trip.start}. Activities include: ${trip.activities||'general sightseeing'}. Create a practical packing list of essentials (NOT clothing — that is handled separately). Focus on: toiletries, documents, electronics, medications, comfort items, and any destination-specific items. Format as a simple list, one item per line, no categories, no bullets, no numbering. Max 20 items.`;
+
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+      body:JSON.stringify({model:'claude-haiku-4-5',max_tokens:400,messages:[{role:'user',content:prompt}]})
+    });
+    if(!res.ok)throw new Error('API error');
+    const data=await res.json();
+    const text=data.content[0].text.trim();
+    content.innerHTML=text.split('\n').filter(l=>l.trim()).map(l=>`<div style="padding:4px 0;border-bottom:1px solid var(--warm2)">${esc(l.trim())}</div>`).join('');
+    // Store for "add all"
+    document.getElementById('sh-ai').dataset.items=text;
+  } catch(err){
+    content.textContent='Could not get suggestions: '+err.message;
+  }
+});
+
+document.getElementById('ai-add-all').addEventListener('click',()=>{
+  const text=document.getElementById('sh-ai').dataset.items||'';
+  const lines=text.split('\n').filter(l=>l.trim());
+  let added=0;
+  lines.forEach(line=>{
+    const label=line.trim();
+    if(label&&!essentials.find(e=>e.label.toLowerCase()===label.toLowerCase())){
+      essentials.push({id:uid(),label,checked:false,custom:true});
+      added++;
+    }
+  });
+  save(K_ESSENTIALS,essentials);
+  closeSheet('sh-ai');renderEssentials();
+  toast(`${added} items added to Essentials`);
+});
+document.getElementById('ai-close').addEventListener('click',()=>closeSheet('sh-ai'));
+
+/* ═══════════════════ SETTINGS ═══════════════════ */
+const apiInput=document.getElementById('api-input');
+try{const k=load(K_API);if(k)apiInput.value=k;}catch{}
+document.getElementById('api-toggle').addEventListener('click',()=>{apiInput.type=apiInput.type==='password'?'text':'password'});
+document.getElementById('api-save').addEventListener('click',()=>{
+  const v=apiInput.value.trim();if(!v){toast('Please enter a key');return;}
+  save(K_API,v);toast('API key saved ✓');
+});
+
+document.getElementById('btn-export').addEventListener('click',()=>{
+  const data={exportedAt:new Date().toISOString(),travelers,trips,essentials,activeTravelerId,activeTripId};
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='TripPack-backup-'+today()+'.json';
+  a.click();toast('Backup exported');
+});
+document.getElementById('btn-import-wrap').addEventListener('click',()=>document.getElementById('btn-import').click());
+document.getElementById('btn-import').addEventListener('change',e=>{
+  const file=e.target.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    try{
+      const data=JSON.parse(ev.target.result);
+      if(!data.travelers)throw new Error('Invalid file');
+      if(!confirm('Replace all current data with this backup?'))return;
+      travelers=data.travelers||[];trips=data.trips||[];essentials=data.essentials||getDefaultEssentials();
+      activeTravelerId=data.activeTravelerId||travelers[0]?.id||null;
+      activeTripId=data.activeTripId||trips[0]?.id||null;
+      save(K_TRAVELERS,travelers);save(K_TRIPS,trips);save(K_ESSENTIALS,essentials);
+      save(K_ACTIVE_T,activeTravelerId);save(K_ACTIVE_TRIP,activeTripId);
+      updatePills();renderWardrobe();renderTrips();renderSettingsTravelers();
+      toast('Backup restored ✓');
+    }catch(err){toast('Could not read backup: '+err.message);}
+  };
+  reader.readAsText(file);e.target.value='';
+});
+
+/* ═══════════════════ PHOTO VIEWER ═══════════════════ */
+window.openPV=function(src){
+  document.getElementById('pv-img').src=src;
+  document.getElementById('photo-viewer').classList.add('on');
+};
+document.getElementById('pv-close').addEventListener('click',()=>document.getElementById('photo-viewer').classList.remove('on'));
+document.getElementById('photo-viewer').addEventListener('click',e=>{
+  if(e.target===document.getElementById('photo-viewer'))document.getElementById('photo-viewer').classList.remove('on');
+});
+
+/* ═══════════════════ INIT ═══════════════════ */
+function renderTripsInit(){renderTrips();}
+// Initial traveler prompt
+if(!travelers.length){
+  setTimeout(()=>{if(!travelers.length)openTravelerSheet(null);},400);
+}
+updatePills();renderWardrobe();renderTripsInit();renderEssentials();
+</script>
+</body>
+</html>
