@@ -578,7 +578,8 @@ document.getElementById('trip-pill-btn').addEventListener('click',()=>{
   const idx=trips.findIndex(t=>t.id===activeTripId);
   activeTripId=trips[(idx+1)%trips.length].id;
   save(K_ACTIVE_TRIP,activeTripId);
-  updatePills();
+  plannerDay=null;
+  updatePills();renderPlanner();renderPackList();
   toast('Switched to '+getActiveTrip().name);
 });
 
@@ -783,7 +784,9 @@ function renderTrips(){
 
 window.selectTrip=function(id){
   activeTripId=id;save(K_ACTIVE_TRIP,activeTripId);
-  updatePills();renderTrips();toast('Trip selected: '+getActiveTrip()?.name);
+  plannerDay=null;
+  updatePills();renderTrips();renderPlanner();renderPackList();
+  toast('Trip selected: '+getActiveTrip()?.name);
 };
 document.getElementById('btn-add-trip').addEventListener('click',()=>openTripSheet(null));
 document.getElementById('tr-dest').addEventListener('input',()=>{
