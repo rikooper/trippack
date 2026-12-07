@@ -205,7 +205,7 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 
 /* ═══════════════════ WARDROBE PICKER SHEET ═══════════════════ */
 .wp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:16px}
-.wp-item{aspect-ratio:3/4;border-radius:var(--radius-sm);overflow:hidden;background:var(--warm2);cursor:pointer;position:relative;box-shadow:var(--shadow)}
+.wp-item{aspect-ratio:3/4;border-radius:var(--radius-sm);overflow:hidden;background:var(--warm2);cursor:pointer;position:relative;box-shadow:var(--shadow);-webkit-user-select:none;user-select:none;touch-action:manipulation}
 .wp-item img{width:100%;height:100%;object-fit:cover}
 .wp-item .wi-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:.62rem;font-weight:600;padding:12px 5px 4px;line-height:1.2}
 .wp-item.selected{outline:2.5px solid var(--teal)}
@@ -339,9 +339,11 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <header class="app-header">
   <h1>TripPack ✈️</h1>
-  <div class="trip-pill" id="trip-pill-btn" style="display:none">
+  <div class="trip-pill" id="trip-pill-btn" style="display:none" role="button" aria-haspopup="true">
     <span id="trip-pill-name">No Trip</span>
+    <span style="font-size:.6rem;margin-left:4px">▾</span>
   </div>
+  <div id="trip-dropdown" style="display:none;position:fixed;top:52px;right:70px;z-index:600;background:var(--card);border-radius:12px;box-shadow:var(--shadow-lg);border:1px solid var(--warm2);min-width:160px;overflow:hidden"></div>
   <div class="traveler-pill" id="traveler-pill-btn">
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
     <span id="traveler-pill-name">Select</span>
@@ -574,17 +576,26 @@ document.getElementById('traveler-pill-btn').addEventListener('click',()=>{
   updatePills();renderWardrobe();
   toast('Switched to '+getActiveTraveler().name);
 });
-document.getElementById('trip-pill-btn').addEventListener('click',()=>{
-  // cycle through trips
+document.getElementById('trip-pill-btn').addEventListener('click',(e)=>{
+  e.stopPropagation();
   if(!trips.length)return;
-  const idx=trips.findIndex(t=>t.id===activeTripId);
-  activeTripId=trips[(idx+1)%trips.length].id;
-  save(K_ACTIVE_TRIP,activeTripId);
-  plannerDay=null;
-  updatePills();renderPlanner();renderPackList();
-  const t=getActiveTrip();
-  if(t&&t.dest&&!t.weatherData&&!t.weatherPhoto)fetchWeatherForTrip(t).then(()=>renderPlanner());
-  toast('Switched to '+getActiveTrip().name);
+  const dd=document.getElementById('trip-dropdown');
+  if(dd.style.display!=='none'){dd.style.display='none';return;}
+  dd.innerHTML=trips.map(t=>`
+    <div data-tid="${t.id}" style="padding:12px 16px;font-size:.85rem;font-weight:${t.id===activeTripId?'700':'400'};color:${t.id===activeTripId?'var(--teal)':'var(--fg)'};cursor:pointer;border-bottom:1px solid var(--warm2);display:flex;align-items:center;gap:8px">
+      ${t.id===activeTripId?'<span style="color:var(--teal)">✓</span>':'<span style="width:12px;display:inline-block"></span>'}
+      ${esc(t.name)}
+    </div>`).join('');
+  dd.querySelectorAll('[data-tid]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      dd.style.display='none';
+      window.selectTrip(el.dataset.tid);
+    });
+  });
+  dd.style.display='block';
+});
+document.addEventListener('click',()=>{
+  document.getElementById('trip-dropdown').style.display='none';
 });
 
 /* ═══════════════════ STORAGE METER ═══════════════════ */
@@ -1087,8 +1098,7 @@ function renderPlanner(){
     if(trip.dest){
       // Auto-fetch on first planner view if no data yet
       fetchWeatherForTrip(trip).then(()=>{
-        const statusEl=content.querySelector('#wx-fetch-status');
-        if(statusEl)renderPlanner();// re-render with data
+        renderPlanner();// re-render with data regardless of current screen
       });
     } else {
       content.querySelector('#weather-upload-area')?.addEventListener('click',()=>content.querySelector('#weather-photo-input')?.click());
@@ -1149,7 +1159,7 @@ function openWardrobePicker(slot){
     }).join('');
 
     content.querySelectorAll('.wp-item').forEach(el=>{
-      el.addEventListener('click',()=>{
+      const toggle=()=>{
         const wid=el.dataset.wid;
         if(pickerSelected.includes(wid)){
           pickerSelected=pickerSelected.filter(x=>x!==wid);
@@ -1158,7 +1168,9 @@ function openWardrobePicker(slot){
           pickerSelected.push(wid);
           el.classList.add('selected');
         }
-      });
+      };
+      el.addEventListener('touchend',(e)=>{e.preventDefault();toggle();});
+      el.addEventListener('click',toggle);
     });
   }
   openSheet('sh-wp');
