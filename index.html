@@ -1334,7 +1334,8 @@ document.getElementById('btn-uncheck-all').addEventListener('click',()=>{
 function renderEssentials(){
   const el=document.getElementById('essentials-content');
   if(!essentials.length){el.innerHTML='<div class="empty"><div class="ei">✅</div><p>No essentials yet.</p></div>';return;}
-  el.innerHTML=essentials.map(e=>`
+  const sorted=[...essentials].sort((a,b)=>a.label.localeCompare(b.label));
+  el.innerHTML=sorted.map(e=>`
     <div class="essential-item${e.checked?' checked':''}" data-eid="${e.id}">
       <div class="essential-check" data-eid="${e.id}">${e.checked?'✓':''}</div>
       <div class="essential-label">${esc(e.label)}</div>
