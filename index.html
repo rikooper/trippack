@@ -290,6 +290,24 @@ input,textarea,select{font-family:inherit;font-size:1rem}
   <ellipse cx="78" cy="244" rx="4.5" ry="2.8" fill="#ecdcb0" transform="rotate(-15,78,244)" opacity="0.8"/>
   <ellipse cx="198" cy="252" rx="3.5" ry="2.2" fill="#ecdcb0" transform="rotate(10,198,252)" opacity="0.65"/>
   <ellipse cx="62" cy="255" rx="3" ry="1.8" fill="#ecdcb0" transform="rotate(25,62,255)" opacity="0.6"/>
+  <!-- Fluffy clouds -->
+  <g opacity="0.82">
+    <ellipse cx="72" cy="68" rx="36" ry="16" fill="white"/>
+    <ellipse cx="88" cy="60" rx="26" ry="15" fill="white"/>
+    <ellipse cx="52" cy="66" rx="20" ry="13" fill="white"/>
+    <ellipse cx="100" cy="66" rx="18" ry="12" fill="white"/>
+  </g>
+  <g opacity="0.72">
+    <ellipse cx="290" cy="58" rx="42" ry="17" fill="white"/>
+    <ellipse cx="308" cy="49" rx="30" ry="16" fill="white"/>
+    <ellipse cx="268" cy="56" rx="22" ry="13" fill="white"/>
+    <ellipse cx="324" cy="56" rx="20" ry="12" fill="white"/>
+  </g>
+  <g opacity="0.58">
+    <ellipse cx="175" cy="80" rx="28" ry="12" fill="white"/>
+    <ellipse cx="188" cy="73" rx="20" ry="11" fill="white"/>
+    <ellipse cx="160" cy="78" rx="16" ry="10" fill="white"/>
+  </g>
   <!-- Seagulls -->
   <path d="M58 106 Q64 101 70 106" fill="none" stroke="#5ab4cc" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
   <path d="M78 95 Q85 90 92 95" fill="none" stroke="#5ab4cc" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
@@ -297,7 +315,7 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 </svg>
 </div>
 
-<!-- MOUNTAIN LAKE — Planner & Pack screens -->
+<!-- MOUNTAIN LAKE — Planner screen only -->
 <div id="scene-mountain" class="scene-bg" style="display:none">
 <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" style="width:100%;height:100%">
   <defs>
@@ -389,6 +407,112 @@ input,textarea,select{font-family:inherit;font-size:1rem}
   <circle cx="156" cy="265" r="2" fill="#e8d840" opacity="0.7"/>
   <circle cx="260" cy="258" r="2.5" fill="#e050a0" opacity="0.75"/>
   <circle cx="265" cy="262" r="2" fill="#e050a0" opacity="0.65"/>
+</svg>
+</div>
+
+<!-- AIRPLANE — Pack This screen -->
+<div id="scene-plane" class="scene-bg" style="display:none">
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" style="width:100%;height:100%">
+  <defs>
+    <radialGradient id="pSpaceG" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1a4a80"/>
+      <stop offset="100%" stop-color="#06152a"/>
+    </radialGradient>
+    <radialGradient id="pEarthG" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#48aadd"/>
+      <stop offset="45%" stop-color="#2a7ab0"/>
+      <stop offset="100%" stop-color="#184870"/>
+    </radialGradient>
+    <radialGradient id="pGlowG" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#80ccff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#80ccff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="earthClip">
+      <circle cx="200" cy="310" r="175"/>
+    </clipPath>
+  </defs>
+  <!-- Deep space sky -->
+  <rect x="0" y="0" width="400" height="300" fill="url(#pSpaceG)"/>
+  <!-- Stars -->
+  <circle cx="30" cy="20" r="1" fill="white" opacity="0.8"/>
+  <circle cx="75" cy="10" r="1.2" fill="white" opacity="0.9"/>
+  <circle cx="120" cy="30" r="0.8" fill="white" opacity="0.7"/>
+  <circle cx="160" cy="15" r="1" fill="white" opacity="0.8"/>
+  <circle cx="210" cy="8" r="1.3" fill="white" opacity="0.9"/>
+  <circle cx="255" cy="22" r="0.9" fill="white" opacity="0.75"/>
+  <circle cx="310" cy="12" r="1.1" fill="white" opacity="0.85"/>
+  <circle cx="360" cy="28" r="0.8" fill="white" opacity="0.7"/>
+  <circle cx="390" cy="8" r="1" fill="white" opacity="0.8"/>
+  <circle cx="50" cy="45" r="0.7" fill="white" opacity="0.6"/>
+  <circle cx="140" cy="50" r="0.9" fill="white" opacity="0.7"/>
+  <circle cx="330" cy="40" r="0.8" fill="white" opacity="0.65"/>
+  <circle cx="20" cy="70" r="1" fill="white" opacity="0.75"/>
+  <circle cx="380" cy="55" r="0.9" fill="white" opacity="0.7"/>
+  <!-- Earth curved horizon at bottom -->
+  <circle cx="200" cy="310" r="175" fill="url(#pEarthG)"/>
+  <!-- Earth atmosphere glow -->
+  <circle cx="200" cy="310" r="183" fill="none" stroke="#60b8f0" stroke-width="6" opacity="0.35"/>
+  <circle cx="200" cy="310" r="190" fill="none" stroke="#40a0e0" stroke-width="3" opacity="0.18"/>
+  <!-- Earth land masses (green continents, simplified) -->
+  <g clip-path="url(#earthClip)">
+    <!-- Ocean base already done by gradient -->
+    <!-- Continent blobs -->
+    <ellipse cx="150" cy="250" rx="45" ry="30" fill="#4a9048" opacity="0.75" transform="rotate(-15,150,250)"/>
+    <ellipse cx="170" cy="268" rx="30" ry="18" fill="#3a7838" opacity="0.7" transform="rotate(-10,170,268)"/>
+    <ellipse cx="250" cy="245" rx="38" ry="22" fill="#4a9048" opacity="0.7" transform="rotate(20,250,245)"/>
+    <ellipse cx="265" cy="260" rx="25" ry="15" fill="#3a7838" opacity="0.65" transform="rotate(15,265,260)"/>
+    <ellipse cx="100" cy="275" rx="22" ry="14" fill="#4a9048" opacity="0.6"/>
+    <ellipse cx="310" cy="275" rx="18" ry="10" fill="#4a9048" opacity="0.55"/>
+    <!-- Ice cap hint at bottom -->
+    <ellipse cx="200" cy="395" rx="90" ry="30" fill="white" opacity="0.4"/>
+    <!-- Clouds over earth -->
+    <ellipse cx="130" cy="235" rx="28" ry="10" fill="white" opacity="0.55" transform="rotate(-5,130,235)"/>
+    <ellipse cx="230" cy="230" rx="22" ry="8" fill="white" opacity="0.5" transform="rotate(8,230,230)"/>
+    <ellipse cx="290" cy="250" rx="18" ry="7" fill="white" opacity="0.45"/>
+    <ellipse cx="170" cy="290" rx="24" ry="8" fill="white" opacity="0.4"/>
+  </g>
+  <!-- Atmosphere glow on horizon -->
+  <ellipse cx="200" cy="142" rx="175" ry="18" fill="url(#pGlowG)" opacity="0.6"/>
+  <!-- High clouds in upper atmosphere -->
+  <g opacity="0.65">
+    <ellipse cx="60" cy="90" rx="30" ry="11" fill="white"/>
+    <ellipse cx="78" cy="84" rx="22" ry="10" fill="white"/>
+    <ellipse cx="44" cy="88" rx="16" ry="8" fill="white"/>
+  </g>
+  <g opacity="0.5">
+    <ellipse cx="330" cy="82" rx="28" ry="10" fill="white"/>
+    <ellipse cx="346" cy="76" rx="20" ry="9" fill="white"/>
+    <ellipse cx="316" cy="80" rx="15" ry="8" fill="white"/>
+  </g>
+  <!-- AIRPLANE — flying left to right, slight nose-up angle -->
+  <g transform="translate(185,118) rotate(-10)">
+    <!-- Fuselage -->
+    <ellipse cx="0" cy="0" rx="40" ry="8" fill="#f0f4f8"/>
+    <!-- Nose -->
+    <path d="M40 0 Q52 -2 54 0 Q52 2 40 0" fill="#e0e8f0"/>
+    <!-- Tail fin (vertical) -->
+    <path d="M-38 0 L-46 -20 L-32 -4 Z" fill="#d0dce8"/>
+    <!-- Tail horizontal stabilizers -->
+    <path d="M-36 -1 L-50 -8 L-42 -1 Z" fill="#d8e4f0"/>
+    <path d="M-36 1 L-50 8 L-42 1 Z" fill="#d8e4f0"/>
+    <!-- Main wings -->
+    <path d="M-5 -1 L-25 -30 L10 -4 Z" fill="#e8f0f8"/>
+    <path d="M-5 1 L-25 30 L10 4 Z" fill="#e8f0f8"/>
+    <!-- Wing detail -->
+    <path d="M-5 -1 L-18 -20 L2 -3" fill="none" stroke="#c8d8e8" stroke-width="0.8" opacity="0.6"/>
+    <path d="M-5 1 L-18 20 L2 3" fill="none" stroke="#c8d8e8" stroke-width="0.8" opacity="0.6"/>
+    <!-- Engines -->
+    <ellipse cx="-10" cy="-16" rx="7" ry="3" fill="#c0ccd8"/>
+    <ellipse cx="-10" cy="16" rx="7" ry="3" fill="#c0ccd8"/>
+    <!-- Windows row -->
+    <ellipse cx="10" cy="-2" rx="2" ry="2" fill="#b8e0f8" opacity="0.9"/>
+    <ellipse cx="18" cy="-2" rx="2" ry="2" fill="#b8e0f8" opacity="0.9"/>
+    <ellipse cx="26" cy="-2" rx="2" ry="2" fill="#b8e0f8" opacity="0.85"/>
+    <ellipse cx="34" cy="-2" rx="1.5" ry="1.8" fill="#b8e0f8" opacity="0.8"/>
+    <!-- Contrail -->
+    <path d="M-42 2 Q-80 10 -130 20 Q-170 28 -200 30" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <path d="M-42 -1 Q-80 4 -130 10 Q-170 16 -200 17" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  </g>
 </svg>
 </div>
 
@@ -616,10 +740,11 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 <div class="screen" id="screen-wardrobe">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
     <div class="section-title" style="margin:0">My Wardrobe</div>
-    <button class="btn btn-primary btn-sm" id="btn-add-clothing">＋ Add</button>
   </div>
   <p class="hint" style="margin-bottom:14px">Photograph your clothes to pack visually. Tap an item to edit or remove.</p>
   <div id="wardrobe-content"></div>
+  <!-- Floating Add button -->
+  <button id="btn-add-clothing" style="position:fixed;bottom:calc(var(--th) + var(--safe-b) + 18px);right:max(20px,var(--safe-r));z-index:300;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--teal-dk));color:#fff;font-size:1.6rem;border:none;box-shadow:0 4px 18px rgba(14,143,168,.5);display:none;align-items:center;justify-content:center;cursor:pointer;line-height:1">＋</button>
 </div>
 
 <!-- TRIPS -->
@@ -804,15 +929,16 @@ document.getElementById('sheet-overlay').addEventListener('click',()=>{if(active
 
 /* ═══════════════════ TAB NAV ═══════════════════ */
 function updateSceneBg(screen){
-  const beachScreens=['trips'];
-  const mountainScreens=['planner','pack'];
-  const sunsetScreens=['wardrobe','essentials','settings'];
-  const beachEl=document.getElementById('scene-trips');
-  const mountainEl=document.getElementById('scene-mountain');
-  const sunsetEl=document.getElementById('scene-sunset');
-  if(beachEl)beachEl.style.display=beachScreens.includes(screen)?'block':'none';
-  if(mountainEl)mountainEl.style.display=mountainScreens.includes(screen)?'block':'none';
-  if(sunsetEl)sunsetEl.style.display=sunsetScreens.includes(screen)?'block':'none';
+  const scenes={
+    'scene-trips':['trips'],
+    'scene-mountain':['planner'],
+    'scene-plane':['pack'],
+    'scene-sunset':['wardrobe','essentials','settings']
+  };
+  Object.entries(scenes).forEach(([id,screens])=>{
+    const el=document.getElementById(id);
+    if(el)el.style.display=screens.includes(screen)?'block':'none';
+  });
 }
 document.querySelectorAll('.tab-btn').forEach(btn=>{
   btn.addEventListener('click',()=>{
@@ -822,6 +948,8 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     document.getElementById('screen-'+btn.dataset.screen).classList.add('active');
     const s=btn.dataset.screen;
     updateSceneBg(s);
+    const fab=document.getElementById('btn-add-clothing');
+    if(fab)fab.style.display=(s==='wardrobe')?'flex':'none';
     if(s==='wardrobe')renderWardrobe();
     if(s==='planner')renderPlanner();
     if(s==='pack')renderPackList();
