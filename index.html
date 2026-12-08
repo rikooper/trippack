@@ -89,8 +89,9 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 .tab-btn.active{color:#22d3ee;font-weight:700}
 
 /* ═══════════════════ SCREENS ═══════════════════ */
-.screen{display:none;padding:14px max(16px,var(--safe-r)) 24px max(16px,var(--safe-l))}
+.screen{display:none;padding:14px max(16px,var(--safe-r)) 24px max(16px,var(--safe-l));position:relative}
 .screen.active{display:block}
+.scene-bg{position:fixed;bottom:calc(var(--th) + var(--safe-b));left:0;right:0;height:54vh;pointer-events:none;z-index:0;opacity:.42}
 
 /* ═══════════════════ TYPE HELPERS ═══════════════════ */
 .section-title{font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;color:var(--fg);margin-bottom:12px}
@@ -224,6 +225,257 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 <body>
 
 <div id="toast"></div>
+
+<!-- SCENE BACKGROUNDS (one per screen, shown/hidden via JS) -->
+<!-- BEACH — Trips screen -->
+<div id="scene-trips" class="scene-bg" style="display:none">
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" style="width:100%;height:100%">
+  <defs>
+    <linearGradient id="bSkyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8eefc" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#7dd6ee"/>
+    </linearGradient>
+    <linearGradient id="bOceanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#45cce4"/>
+      <stop offset="100%" stop-color="#1a9bb5"/>
+    </linearGradient>
+    <linearGradient id="bSandG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#edd48a"/>
+      <stop offset="100%" stop-color="#c9a040"/>
+    </linearGradient>
+    <linearGradient id="bTrunkG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a5c30"/><stop offset="100%" stop-color="#9a7840"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="400" height="300" fill="url(#bSkyG)"/>
+  <ellipse cx="200" cy="175" rx="260" ry="42" fill="url(#bOceanG)"/>
+  <rect x="0" y="175" width="400" height="62" fill="#1a9bb5"/>
+  <path d="M20 178 Q60 174 100 178 Q140 182 180 178 Q220 174 260 178 Q300 182 340 178 Q370 175 400 178" fill="none" stroke="#6de0f5" stroke-width="1.5" opacity="0.6"/>
+  <path d="M0 187 Q50 183 100 187 Q150 191 200 187 Q250 183 300 187 Q350 191 400 187" fill="none" stroke="#6de0f5" stroke-width="1" opacity="0.4"/>
+  <path d="M0 210 Q80 198 160 205 Q240 212 320 202 Q360 198 400 205 L400 300 L0 300 Z" fill="url(#bSandG)"/>
+  <path d="M10 230 Q80 226 150 230 Q220 234 290 229 Q340 226 390 230" fill="none" stroke="#b8880a" stroke-width="0.8" opacity="0.4"/>
+  <path d="M0 250 Q70 246 140 250 Q210 254 280 249 Q330 246 400 250" fill="none" stroke="#b8880a" stroke-width="0.8" opacity="0.3"/>
+  <!-- Palm trunk -->
+  <path d="M312 262 C310 242 296 212 283 186 C272 164 260 147 254 128" fill="none" stroke="url(#bTrunkG)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M308 250 Q299 249 293 247" fill="none" stroke="#5a3c10" stroke-width="1.5" opacity="0.45"/>
+  <path d="M300 232 Q291 230 285 228" fill="none" stroke="#5a3c10" stroke-width="1.5" opacity="0.45"/>
+  <path d="M290 212 Q281 210 276 208" fill="none" stroke="#5a3c10" stroke-width="1.5" opacity="0.45"/>
+  <path d="M278 192 Q270 190 265 188" fill="none" stroke="#5a3c10" stroke-width="1.5" opacity="0.45"/>
+  <path d="M267 170 Q260 168 256 166" fill="none" stroke="#5a3c10" stroke-width="1.5" opacity="0.45"/>
+  <!-- Fronds -->
+  <path d="M254 128 C238 126 212 131 192 141 C177 149 167 158 162 166" fill="none" stroke="#2e7a2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M254 128 C243 116 222 108 202 114 C185 119 172 130 165 141" fill="none" stroke="#2e7a2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M254 128 C246 113 236 97 219 93 C205 88 192 94 183 103" fill="none" stroke="#2e7a2e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M254 128 C254 110 248 92 237 82 C228 73 216 71 206 75" fill="none" stroke="#2e7a2e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M254 128 C268 118 286 113 300 117 C313 121 322 129 326 138" fill="none" stroke="#236023" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M254 128 C268 126 286 131 300 140 C311 148 317 158 318 168" fill="none" stroke="#236023" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <!-- Frond midrib highlights -->
+  <path d="M254 128 C238 128 212 133 192 143" fill="none" stroke="#4ab84a" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M254 128 C243 118 222 110 202 116" fill="none" stroke="#4ab84a" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <!-- Coconuts -->
+  <circle cx="254" cy="132" r="5.5" fill="#7a5c20" opacity="0.85"/>
+  <circle cx="260" cy="136" r="4.5" fill="#8a6c28" opacity="0.75"/>
+  <circle cx="248" cy="137" r="4" fill="#7a5c20" opacity="0.75"/>
+  <!-- Starfish -->
+  <g transform="translate(118,236) rotate(18)" opacity="0.92">
+    <path d="M0,-15 L2.8,-4.5 L13,-4.5 L4.5,2 L7.5,13 L0,6.5 L-7.5,13 L-4.5,2 L-13,-4.5 L-2.8,-4.5 Z" fill="#e06828"/>
+    <circle cx="0" cy="-8" r="1.3" fill="#b04818" opacity="0.7"/>
+    <circle cx="7" cy="-2" r="1.1" fill="#b04818" opacity="0.7"/>
+    <circle cx="4.5" cy="7" r="1.1" fill="#b04818" opacity="0.7"/>
+    <circle cx="-4.5" cy="7" r="1.1" fill="#b04818" opacity="0.7"/>
+    <circle cx="-7" cy="-2" r="1.1" fill="#b04818" opacity="0.7"/>
+    <circle cx="0" cy="0" r="2.2" fill="#b04818" opacity="0.5"/>
+  </g>
+  <!-- Shells -->
+  <ellipse cx="78" cy="244" rx="4.5" ry="2.8" fill="#ecdcb0" transform="rotate(-15,78,244)" opacity="0.8"/>
+  <ellipse cx="198" cy="252" rx="3.5" ry="2.2" fill="#ecdcb0" transform="rotate(10,198,252)" opacity="0.65"/>
+  <ellipse cx="62" cy="255" rx="3" ry="1.8" fill="#ecdcb0" transform="rotate(25,62,255)" opacity="0.6"/>
+  <!-- Seagulls -->
+  <path d="M58 106 Q64 101 70 106" fill="none" stroke="#5ab4cc" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M78 95 Q85 90 92 95" fill="none" stroke="#5ab4cc" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M38 118 Q43 115 48 118" fill="none" stroke="#5ab4cc" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+</div>
+
+<!-- MOUNTAIN LAKE — Planner & Pack screens -->
+<div id="scene-mountain" class="scene-bg" style="display:none">
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" style="width:100%;height:100%">
+  <defs>
+    <linearGradient id="mSkyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c0dff5" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8bbfe0"/>
+    </linearGradient>
+    <linearGradient id="mLakeG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a9ed4"/>
+      <stop offset="100%" stop-color="#2a6ea0"/>
+    </linearGradient>
+    <linearGradient id="mMtn1G" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f4f8"/>
+      <stop offset="40%" stop-color="#b0c0d0"/>
+      <stop offset="100%" stop-color="#6a8090"/>
+    </linearGradient>
+    <linearGradient id="mMtn2G" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8eff5"/>
+      <stop offset="35%" stop-color="#8aaac0"/>
+      <stop offset="100%" stop-color="#4a6878"/>
+    </linearGradient>
+    <linearGradient id="mMtn3G" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8e8f0"/>
+      <stop offset="100%" stop-color="#5a7888"/>
+    </linearGradient>
+    <linearGradient id="mGrassG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a9050"/>
+      <stop offset="100%" stop-color="#3a6830"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect x="0" y="0" width="400" height="300" fill="url(#mSkyG)"/>
+  <!-- Clouds -->
+  <ellipse cx="80" cy="60" rx="38" ry="16" fill="white" opacity="0.55"/>
+  <ellipse cx="105" cy="54" rx="28" ry="14" fill="white" opacity="0.55"/>
+  <ellipse cx="58" cy="58" rx="22" ry="12" fill="white" opacity="0.45"/>
+  <ellipse cx="290" cy="48" rx="30" ry="13" fill="white" opacity="0.45"/>
+  <ellipse cx="315" cy="44" rx="22" ry="11" fill="white" opacity="0.45"/>
+  <!-- Background mountains -->
+  <path d="M-10 180 L60 80 L130 180 Z" fill="url(#mMtn3G)" opacity="0.6"/>
+  <path d="M80 180 L170 60 L260 180 Z" fill="url(#mMtn3G)" opacity="0.65"/>
+  <path d="M230 180 L310 75 L390 180 Z" fill="url(#mMtn3G)" opacity="0.6"/>
+  <!-- Snow caps on background -->
+  <path d="M60 80 L48 110 L72 110 Z" fill="white" opacity="0.7"/>
+  <path d="M170 60 L155 95 L185 95 Z" fill="white" opacity="0.75"/>
+  <path d="M310 75 L296 108 L324 108 Z" fill="white" opacity="0.7"/>
+  <!-- Main foreground mountains -->
+  <path d="M-20 210 L80 95 L180 210 Z" fill="url(#mMtn1G)"/>
+  <path d="M120 210 L240 70 L360 210 Z" fill="url(#mMtn2G)"/>
+  <path d="M280 210 L370 100 L460 210 Z" fill="url(#mMtn1G)" opacity="0.9"/>
+  <!-- Snow caps foreground -->
+  <path d="M80 95 L62 135 L98 135 Z" fill="white" opacity="0.9"/>
+  <path d="M80 95 L70 118 L90 118" fill="none" stroke="white" stroke-width="1" opacity="0.6"/>
+  <path d="M240 70 L218 115 L262 115 Z" fill="white" opacity="0.92"/>
+  <path d="M240 70 L228 100 L252 100" fill="none" stroke="white" stroke-width="1" opacity="0.6"/>
+  <path d="M370 100 L355 132 L385 132 Z" fill="white" opacity="0.88"/>
+  <!-- Green treeline -->
+  <path d="M0 200 Q40 185 80 190 Q120 195 160 188 Q200 181 240 188 Q280 195 320 188 Q360 181 400 190 L400 215 L0 215 Z" fill="url(#mGrassG)"/>
+  <!-- Pine trees on shoreline -->
+  <g opacity="0.85">
+    <!-- Tree 1 -->
+    <polygon points="30,195 22,215 38,215" fill="#2a5a28"/>
+    <polygon points="30,205 20,222 40,222" fill="#336830"/>
+    <rect x="28" y="220" width="4" height="8" fill="#6a4820"/>
+    <!-- Tree 2 -->
+    <polygon points="55,190 46,212 64,212" fill="#2a5a28"/>
+    <polygon points="55,202 44,220 66,220" fill="#336830"/>
+    <rect x="53" y="218" width="4" height="8" fill="#6a4820"/>
+    <!-- Tree 3 -->
+    <polygon points="340,192 332,212 348,212" fill="#2a5a28"/>
+    <polygon points="340,203 330,220 350,220" fill="#336830"/>
+    <rect x="338" y="218" width="4" height="8" fill="#6a4820"/>
+    <!-- Tree 4 -->
+    <polygon points="368,188 359,210 377,210" fill="#2a5a28"/>
+    <polygon points="368,200 357,218 379,218" fill="#336830"/>
+    <rect x="366" y="216" width="4" height="8" fill="#6a4820"/>
+  </g>
+  <!-- Lake -->
+  <ellipse cx="200" cy="232" rx="185" ry="38" fill="url(#mLakeG)"/>
+  <!-- Mountain reflection in lake -->
+  <path d="M120 232 L200 262 L280 232" fill="#3a80b8" opacity="0.35"/>
+  <!-- Lake shimmer -->
+  <path d="M50 228 Q120 224 190 228 Q260 232 330 228" fill="none" stroke="#8ad0f0" stroke-width="1.2" opacity="0.5"/>
+  <path d="M80 236 Q150 232 220 236 Q290 240 350 236" fill="none" stroke="#8ad0f0" stroke-width="1" opacity="0.35"/>
+  <!-- Foreground grass/shore -->
+  <path d="M0 258 Q100 248 200 254 Q300 260 400 252 L400 300 L0 300 Z" fill="#4a7840" opacity="0.75"/>
+  <!-- A few wildflowers -->
+  <circle cx="150" cy="262" r="2.5" fill="#e8d840" opacity="0.8"/>
+  <circle cx="156" cy="265" r="2" fill="#e8d840" opacity="0.7"/>
+  <circle cx="260" cy="258" r="2.5" fill="#e050a0" opacity="0.75"/>
+  <circle cx="265" cy="262" r="2" fill="#e050a0" opacity="0.65"/>
+</svg>
+</div>
+
+<!-- SUNSET — Wardrobe, Essentials, Settings screens -->
+<div id="scene-sunset" class="scene-bg" style="display:none">
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" style="width:100%;height:100%">
+  <defs>
+    <radialGradient id="sunG" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="30%" stop-color="#ffb830"/>
+      <stop offset="60%" stop-color="#ff7020"/>
+      <stop offset="100%" stop-color="#c03010" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sSkyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2060" stop-opacity="0.5"/>
+      <stop offset="40%" stop-color="#8830a0" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#e85820"/>
+      <stop offset="100%" stop-color="#ff9020"/>
+    </linearGradient>
+    <linearGradient id="sWaterG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e86020"/>
+      <stop offset="50%" stop-color="#c04010"/>
+      <stop offset="100%" stop-color="#802808"/>
+    </linearGradient>
+    <linearGradient id="sLandG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1008"/>
+      <stop offset="100%" stop-color="#100808"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect x="0" y="0" width="400" height="300" fill="url(#sSkyG)"/>
+  <!-- Sun glow -->
+  <ellipse cx="200" cy="175" rx="200" ry="120" fill="url(#sunG)" opacity="0.7"/>
+  <!-- Sun disc -->
+  <ellipse cx="200" cy="175" rx="30" ry="30" fill="#ffe880" opacity="0.95"/>
+  <ellipse cx="200" cy="175" rx="22" ry="22" fill="#fff4a0"/>
+  <!-- Sun rays -->
+  <line x1="200" y1="138" x2="200" y2="128" stroke="#ffe066" stroke-width="2" opacity="0.6"/>
+  <line x1="175" y1="148" x2="168" y2="140" stroke="#ffe066" stroke-width="2" opacity="0.5"/>
+  <line x1="225" y1="148" x2="232" y2="140" stroke="#ffe066" stroke-width="2" opacity="0.5"/>
+  <line x1="162" y1="170" x2="150" y2="168" stroke="#ffe066" stroke-width="2" opacity="0.45"/>
+  <line x1="238" y1="170" x2="250" y2="168" stroke="#ffe066" stroke-width="2" opacity="0.45"/>
+  <!-- Horizon glow band -->
+  <ellipse cx="200" cy="176" rx="200" ry="22" fill="#ffb830" opacity="0.45"/>
+  <!-- Clouds catching light -->
+  <ellipse cx="80" cy="130" rx="50" ry="18" fill="#e06040" opacity="0.55"/>
+  <ellipse cx="108" cy="122" rx="38" ry="15" fill="#e87050" opacity="0.5"/>
+  <ellipse cx="310" cy="118" rx="45" ry="17" fill="#d05030" opacity="0.5"/>
+  <ellipse cx="335" cy="110" rx="30" ry="13" fill="#c84028" opacity="0.5"/>
+  <ellipse cx="150" cy="100" rx="35" ry="13" fill="#c03898" opacity="0.4"/>
+  <ellipse cx="260" cy="94" rx="40" ry="14" fill="#9828a0" opacity="0.4"/>
+  <!-- Water / horizon -->
+  <ellipse cx="200" cy="184" rx="250" ry="30" fill="url(#sWaterG)" opacity="0.8"/>
+  <rect x="0" y="184" width="400" height="80" fill="#802808"/>
+  <!-- Sun reflection on water -->
+  <ellipse cx="200" cy="195" rx="20" ry="6" fill="#ffe880" opacity="0.7"/>
+  <path d="M185 200 Q200 196 215 200" fill="none" stroke="#ffcc40" stroke-width="2" opacity="0.6"/>
+  <path d="M178 207 Q200 202 222 207" fill="none" stroke="#ffaa20" stroke-width="1.5" opacity="0.45"/>
+  <path d="M172 214 Q200 208 228 214" fill="none" stroke="#ff8810" stroke-width="1" opacity="0.35"/>
+  <!-- Water ripple highlights -->
+  <path d="M40 192 Q80 188 120 192" fill="none" stroke="#e86820" stroke-width="1" opacity="0.4"/>
+  <path d="M280 190 Q320 186 360 190" fill="none" stroke="#e86820" stroke-width="1" opacity="0.4"/>
+  <!-- Dark silhouette land masses -->
+  <path d="M0 240 Q30 228 70 232 Q100 236 130 230 L130 300 L0 300 Z" fill="url(#sLandG)" opacity="0.9"/>
+  <path d="M270 234 Q310 226 350 230 Q380 234 400 228 L400 300 L270 300 Z" fill="url(#sLandG)" opacity="0.9"/>
+  <!-- Silhouette trees on left land -->
+  <rect x="20" y="206" width="4" height="28" fill="#0a0808" opacity="0.9"/>
+  <ellipse cx="22" cy="203" rx="10" ry="12" fill="#0a0808" opacity="0.9"/>
+  <rect x="45" y="210" width="3" height="24" fill="#0a0808" opacity="0.9"/>
+  <ellipse cx="46" cy="207" rx="8" ry="10" fill="#0a0808" opacity="0.9"/>
+  <rect x="100" y="204" width="4" height="28" fill="#0a0808" opacity="0.85"/>
+  <ellipse cx="102" cy="201" rx="11" ry="13" fill="#0a0808" opacity="0.85"/>
+  <!-- Silhouette trees on right land -->
+  <rect x="295" y="207" width="4" height="27" fill="#0a0808" opacity="0.9"/>
+  <ellipse cx="297" cy="204" rx="10" ry="12" fill="#0a0808" opacity="0.9"/>
+  <rect x="330" y="204" width="3.5" height="30" fill="#0a0808" opacity="0.9"/>
+  <ellipse cx="332" cy="201" rx="12" ry="14" fill="#0a0808" opacity="0.9"/>
+  <rect x="368" y="210" width="3" height="24" fill="#0a0808" opacity="0.85"/>
+  <ellipse cx="370" cy="207" rx="8" ry="10" fill="#0a0808" opacity="0.85"/>
+  <!-- Birds in silhouette -->
+  <path d="M130 115 Q136 110 142 115" fill="none" stroke="#0a0820" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  <path d="M155 108 Q162 102 169 108" fill="none" stroke="#0a0820" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M240 105 Q247 99 254 105" fill="none" stroke="#0a0820" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M265 112 Q270 107 275 112" fill="none" stroke="#0a0820" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M118 128 Q122 124 126 128" fill="none" stroke="#0a0820" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
+</svg>
+</div>
 
 <!-- PHOTO VIEWER -->
 <div class="photo-viewer" id="photo-viewer">
@@ -551,6 +803,17 @@ function closeSheet(id){
 document.getElementById('sheet-overlay').addEventListener('click',()=>{if(activeSheet)closeSheet(activeSheet)});
 
 /* ═══════════════════ TAB NAV ═══════════════════ */
+function updateSceneBg(screen){
+  const beachScreens=['trips'];
+  const mountainScreens=['planner','pack'];
+  const sunsetScreens=['wardrobe','essentials','settings'];
+  const beachEl=document.getElementById('scene-trips');
+  const mountainEl=document.getElementById('scene-mountain');
+  const sunsetEl=document.getElementById('scene-sunset');
+  if(beachEl)beachEl.style.display=beachScreens.includes(screen)?'block':'none';
+  if(mountainEl)mountainEl.style.display=mountainScreens.includes(screen)?'block':'none';
+  if(sunsetEl)sunsetEl.style.display=sunsetScreens.includes(screen)?'block':'none';
+}
 document.querySelectorAll('.tab-btn').forEach(btn=>{
   btn.addEventListener('click',()=>{
     document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
@@ -558,6 +821,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     btn.classList.add('active');
     document.getElementById('screen-'+btn.dataset.screen).classList.add('active');
     const s=btn.dataset.screen;
+    updateSceneBg(s);
     if(s==='wardrobe')renderWardrobe();
     if(s==='planner')renderPlanner();
     if(s==='pack')renderPackList();
@@ -565,6 +829,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     if(s==='settings'){renderSettingsTravelers();updateStorageMeter();}
   });
 });
+updateSceneBg('trips');
 
 /* ═══════════════════ HEADER PILLS ═══════════════════ */
 function updatePills(){
