@@ -271,9 +271,13 @@ input,textarea,select{font-family:inherit;font-size:1rem}
 <div class="sheet" id="sh-wardrobe-add">
   <div class="sheet-handle"></div>
   <div class="sheet-title">Add Clothing Item</div>
+  <div style="display:flex;gap:8px;margin-bottom:10px">
+    <button id="wi-mode-camera" onclick="setWiMode('camera')" style="flex:1;padding:8px;border-radius:var(--radius-sm);border:1.5px solid var(--teal);background:var(--teal);color:#fff;font-size:.85rem;font-weight:600;cursor:pointer">📷 Camera</button>
+    <button id="wi-mode-library" onclick="setWiMode('library')" style="flex:1;padding:8px;border-radius:var(--radius-sm);border:1.5px solid var(--warm3);background:var(--warm);color:var(--fg2);font-size:.85rem;font-weight:600;cursor:pointer">🖼 Library</button>
+  </div>
   <div style="border:2px dashed var(--warm3);border-radius:var(--radius);padding:22px;text-align:center;cursor:pointer;background:var(--warm);margin-bottom:14px" id="wi-photo-area">
     <div style="font-size:2rem">👗</div>
-    <p style="font-size:.85rem;color:var(--fg3);margin-top:6px">Tap to photograph clothing item</p>
+    <p id="wi-photo-hint" style="font-size:.85rem;color:var(--fg3);margin-top:6px">Tap to take photo</p>
     <input type="file" id="wi-photo-input" accept="image/*" capture="environment" style="display:none">
   </div>
   <img id="wi-preview" style="display:none;width:100%;border-radius:var(--radius-sm);margin-bottom:12px;max-height:220px;object-fit:cover">
@@ -763,6 +767,23 @@ function openWardrobeAddSheet(w){
   openSheet('sh-wardrobe-add');
 }
 document.getElementById('wi-cat').addEventListener('change',e=>{lastWardrobeCat=e.target.value;});
+window.setWiMode=function(mode){
+  const inp=document.getElementById('wi-photo-input');
+  const hint=document.getElementById('wi-photo-hint');
+  const btnCam=document.getElementById('wi-mode-camera');
+  const btnLib=document.getElementById('wi-mode-library');
+  if(mode==='camera'){
+    inp.setAttribute('capture','environment');
+    hint.textContent='Tap to take photo';
+    btnCam.style.background='var(--teal)';btnCam.style.color='#fff';btnCam.style.borderColor='var(--teal)';
+    btnLib.style.background='var(--warm)';btnLib.style.color='var(--fg2)';btnLib.style.borderColor='var(--warm3)';
+  }else{
+    inp.removeAttribute('capture');
+    hint.textContent='Tap to choose from library or files';
+    btnLib.style.background='var(--teal)';btnLib.style.color='#fff';btnLib.style.borderColor='var(--teal)';
+    btnCam.style.background='var(--warm)';btnCam.style.color='var(--fg2)';btnCam.style.borderColor='var(--warm3)';
+  }
+};
 document.getElementById('wi-photo-area').addEventListener('click',()=>document.getElementById('wi-photo-input').click());
 document.getElementById('wi-photo-input').addEventListener('change',async e=>{
   const file=e.target.files[0];if(!file)return;
